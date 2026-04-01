@@ -1,54 +1,72 @@
 import pandas as pd
-import pickle
-from sklearn.model_selection import train_test_split
 from sklearn.tree import DecisionTreeClassifier
 from sklearn.preprocessing import LabelEncoder
+import pickle
+import os
 
-# Load datasets
-df1 = pd.read_csv("data/cap_round1.csv")
-df2 = pd.read_csv("data/cap_round2.csv")
+# Load dataset
+df = pd.read_csv("data/cap_round1.csv")
 
-df1["CAP_Round"] = 1
-df2["CAP_Round"] = 2
+# Clean column names
+df.columns = df.columns.str.strip()
 
-df = pd.concat([df1, df2], ignore_index=True)
-
-# Clean
-df = df.dropna()
+print("Original Columns:", df.columns)
 
 # Rename columns
-df.rename(columns={
+df = df.rename(columns={
+    "Institute Code": "Institute",
     "College Name": "College",
-    "Course": "Branch"
-}, inplace=True)
+    "Course": "Branch",
+    "Category": "Category",
+    "Percentage": "Cutoff"
+})
 
-# Encode
+print("Renamed Columns:", df.columns)
+
+# Drop missing values
+df = df.dropna()
+
+# Features & target
+X = df[["Cutoff", "Branch", "Category"]]
+y = df["College"]
+
+# Encoding
 le_branch = LabelEncoder()
 le_category = LabelEncoder()
 le_college = LabelEncoder()
 
-df["Branch"] = le_branch.fit_transform(df["Branch"])
-df["Category"] = le_category.fit_transform(df["Category"])
-df["College"] = le_college.fit_transform(df["College"])
+X["Branch"] = le_branch.fit_transform(X["Branch"])
+X["Category"] = le_category.fit_transform(X["Category"])
 
-# Features & target
-X = df[["Percentage", "Branch", "Category", "CAP_Round"]]
-y = df["College"]
+y = le_college.fit_transform(y)
 
-# Train model
-model = DecisionTreeClassifier(max_depth=10, random_state=42)
+# Train Decision Tree
+model = DecisionTreeClassifier(
+    criterion="entropy",
+    max_depth=12,
+    random_state=42
+)
+
 model.fit(X, y)
 
-# print(le_college.inverse_transform([81, 82, 83, 84, 85, 86, 87, 88, 89, 90]))
+print("✅ Model trained successfully!")
+
+# Create folder
+os.makedirs("saved_model", exist_ok=True)
 
 # Save model
-pickle.dump(model, open("saved_model/dt_model.pkl", "wb"))
+pickle.dump(model, open("saved_model/dt_model_cap_round_1_2025.pkl", "wb"))
 
 # Save encoders
-pickle.dump({
+encoders = {
     "branch": le_branch,
     "category": le_category,
     "college": le_college
-}, open("saved_model/encoders.pkl", "wb"))
+}
 
-print("✅ Model trained successfully")
+pickle.dump(encoders, open("saved_model/encoders_cap_round_1_2025.pkl", "wb"))
+
+# Save cleaned dataset
+df.to_csv("saved_model/cleaned_data_cap_round_1_2025.csv", index=False)
+
+print("✅ Model + encoders + data saved!")
