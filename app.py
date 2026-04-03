@@ -4,17 +4,6 @@ import pickle
 
 app = Flask(__name__)
 
-# Load model
-model = pickle.load(open("saved_model/dt_model_cap_round_1_2025.pkl", "rb"))
-encoders = pickle.load(open("saved_model/encoders_cap_round_1_2025.pkl", "rb"))
-
-le_branch = encoders["branch"]
-le_category = encoders["category"]
-le_college = encoders["college"]
-
-# Load dataset
-df = pd.read_csv("saved_model/cleaned_data_cap_round_1_2025.csv")
-
 
 @app.route("/predict", methods=["POST"])
 def predict():
@@ -24,15 +13,30 @@ def predict():
         percentage = data["percentage"]
         branch = data["branch"]
         category = data["category"]
+        round_no = data["round"]
+        year = data["year"]
 
-        # ✅ Validate category
+        # 🔥 DYNAMIC FILE PATHS
+        model_path = f"saved_model/dt_model_cap_round_{round_no}_{year}.pkl"
+        encoder_path = f"saved_model/encoders_cap_round_{round_no}_{year}.pkl"
+        data_path = f"saved_model/cleaned_data_cap_round_{round_no}_{year}.csv"
+
+        # Load dynamically
+        model = pickle.load(open(model_path, "rb"))
+        encoders = pickle.load(open(encoder_path, "rb"))
+        df = pd.read_csv(data_path)
+
+        le_branch = encoders["branch"]
+        le_category = encoders["category"]
+        le_college = encoders["college"]
+
+        # Validate
         if category not in le_category.classes_:
             return jsonify({
                 "error": "Invalid category",
                 "valid_categories": list(le_category.classes_)
             })
 
-        # ✅ Validate branch
         if branch not in le_branch.classes_:
             return jsonify({
                 "error": "Invalid branch",
@@ -40,7 +44,7 @@ def predict():
             })
 
         # ==============================
-        # 🔮 STEP 1: MODEL PREDICTION
+        # 🔮 MODEL PREDICTION
         # ==============================
         input_df = pd.DataFrame([{
             "Cutoff": percentage,
@@ -55,7 +59,7 @@ def predict():
         predicted_college = le_college.inverse_transform(pred)[0]
 
         # ==============================
-        # 📊 STEP 2: ALL COLLEGES (<= %)
+        # 📊 FILTER RESULTS
         # ==============================
         all_colleges = df[
             (df["Branch"] == branch) &
@@ -63,16 +67,12 @@ def predict():
             (df["Cutoff"] <= percentage)
         ]
 
-        # Sort best → lowest
         all_colleges = all_colleges.sort_values(by="Cutoff", ascending=False)
-
-        # Limit results (optional)
-        all_colleges = all_colleges.head(50)
 
         return jsonify({
             "predicted_college": predicted_college,
             "total_options": len(all_colleges),
-            "colleges": all_colleges.to_dict(orient="records")
+            "colleges": all_colleges.head(50).to_dict(orient="records")
         })
 
     except Exception as e:

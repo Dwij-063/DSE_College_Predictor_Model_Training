@@ -5,7 +5,7 @@ import pickle
 import os
 
 # Load dataset
-df = pd.read_csv("data/cap_round1.csv")
+df = pd.read_csv("data/Combine cap round 2.csv")
 
 # Clean column names
 df.columns = df.columns.str.strip()
@@ -55,7 +55,7 @@ print("✅ Model trained successfully!")
 os.makedirs("saved_model", exist_ok=True)
 
 # Save model
-pickle.dump(model, open("saved_model/dt_model_cap_round_1_2025.pkl", "wb"))
+pickle.dump(model, open("saved_model/dt_model_combine_cap_round_2.pkl", "wb"))
 
 # Save encoders
 encoders = {
@@ -64,9 +64,9 @@ encoders = {
     "college": le_college
 }
 
-pickle.dump(encoders, open("saved_model/encoders_cap_round_1_2025.pkl", "wb"))
+pickle.dump(encoders, open("saved_model/encoders_combine_cap_round_2.pkl", "wb"))
 
 # Save cleaned dataset
-df.to_csv("saved_model/cleaned_data_cap_round_1_2025.csv", index=False)
+df.to_csv("saved_model/cleaned_data_combine_cap_round_2.csv", index=False)
 
 print("✅ Model + encoders + data saved!")
