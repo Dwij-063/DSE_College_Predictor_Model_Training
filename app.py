@@ -17,9 +17,18 @@ def predict():
         year = data["year"]
 
         # 🔥 DYNAMIC FILE PATHS
-        model_path = f"saved_model/dt_model_cap_round_{round_no}_{year}.pkl"
-        encoder_path = f"saved_model/encoders_cap_round_{round_no}_{year}.pkl"
-        data_path = f"saved_model/cleaned_data_cap_round_{round_no}_{year}.csv"
+        # ==============================
+# 🔥 DYNAMIC FILE PATH HANDLING
+# ==============================
+
+        if str(year).lower() == "combine":
+            model_path = f"saved_model/dt_model_combine_cap_round_{round_no}.pkl"
+            encoder_path = f"saved_model/encoders_combine_cap_round_{round_no}.pkl"
+            data_path = f"saved_model/cleaned_data_combine_cap_round_{round_no}.csv"
+        else:
+            model_path = f"saved_model/dt_model_cap_round_{round_no}_{year}.pkl"
+            encoder_path = f"saved_model/encoders_cap_round_{round_no}_{year}.pkl"
+            data_path = f"saved_model/cleaned_data_cap_round_{round_no}_{year}.csv"
 
         # Load dynamically
         model = pickle.load(open(model_path, "rb"))
@@ -30,14 +39,16 @@ def predict():
         le_category = encoders["category"]
         le_college = encoders["college"]
 
-        # Validate
+        # ==============================
+        # ✅ VALIDATION (Flexible)
+        # ==============================
         if category not in le_category.classes_:
             return jsonify({
                 "error": "Invalid category",
                 "valid_categories": list(le_category.classes_)
             })
 
-        if branch not in le_branch.classes_:
+        if not any(branch.lower() in b.lower() for b in le_branch.classes_):
             return jsonify({
                 "error": "Invalid branch",
                 "valid_branches": list(le_branch.classes_)
@@ -52,27 +63,61 @@ def predict():
             "Category": category
         }])
 
-        input_df["Branch"] = le_branch.transform(input_df["Branch"])
+        # Try to map input branch to closest known branch for model
+        matched_branch_for_model = next(
+            (b for b in le_branch.classes_ if branch.lower() in b.lower()),
+            le_branch.classes_[0]
+        )
+
+        input_df["Branch"] = le_branch.transform([matched_branch_for_model])
         input_df["Category"] = le_category.transform(input_df["Category"])
 
         pred = model.predict(input_df)
         predicted_college = le_college.inverse_transform(pred)[0]
 
         # ==============================
-        # 📊 FILTER RESULTS
+        # 📊 SMART FILTER RESULTS
         # ==============================
+        STOPWORDS = ["engineering", "technology", "and", "&"]
+
+        branch_keywords = [
+            word for word in branch.lower().split()
+            if word not in STOPWORDS
+        ]
+
+        matched_branches = [
+            b for b in df["Branch"].str.lower().unique()
+            if any(keyword in b for keyword in branch_keywords)
+        ]
+
         all_colleges = df[
-            (df["Branch"] == branch) &
+            (df["Branch"].str.lower().isin(matched_branches)) &
             (df["Category"] == category) &
             (df["Cutoff"] <= percentage)
         ]
 
-        all_colleges = all_colleges.sort_values(by="Cutoff", ascending=False)
+        # ==============================
+        # 🧠 REMOVE DUPLICATES (ONLY FOR COMBINE)
+        # ==============================
 
+        if str(year).lower() == "combine":
+            all_colleges = (
+                all_colleges
+                .sort_values(by="Cutoff", ascending=False)
+                .groupby(["College", "Branch", "Category"], as_index=False)
+                .first()
+            )
+            all_colleges = all_colleges.sort_values(by="Cutoff", ascending=False)
+        else:
+            all_colleges = all_colleges.sort_values(by="Cutoff", ascending=False)
+
+        # ==============================
+        # 📦 RESPONSE
+        # ==============================
         return jsonify({
             "predicted_college": predicted_college,
             "total_options": len(all_colleges),
-            "colleges": all_colleges.head(50).to_dict(orient="records")
+            "colleges": all_colleges.to_dict(orient="records")
         })
 
     except Exception as e:
