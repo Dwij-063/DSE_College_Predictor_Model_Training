@@ -309,23 +309,23 @@ Institute Code,College Name,Choice Code,Course,Category,Percentage
 1116,"Shri Shivaji Education Societys College of Engineering and Technology, Akola (Un-Aided)",111661210,Mechanical Engineering,GOPEN,68.87
 1116,"Shri Shivaji Education Societys College of Engineering and Technology, Akola (Un-Aided)",111661210,Mechanical Engineering,GOBC,67.54
 1116,"Shri Shivaji Education Societys College of Engineering and Technology, Akola (Un-Aided)",111661210,Mechanical Engineering,LOPEN,67.88
-1117,Janata Shikshan Prasarak Mandal (Un-Aided),111719110,Civil Engineering,GOPEN,63.84
-1117,Janata Shikshan Prasarak Mandal (Un-Aided),111719110,Civil Engineering,GSC,55.16
-1117,Janata Shikshan Prasarak Mandal (Un-Aided),111724210,Computer Science and Engineering,GOPEN,72.4
-1117,Janata Shikshan Prasarak Mandal (Un-Aided),111724210,Computer Science and Engineering,GSC,70.06
-1117,Janata Shikshan Prasarak Mandal (Un-Aided),111724210,Computer Science and Engineering,GNTA,71.94
-1117,Janata Shikshan Prasarak Mandal (Un-Aided),111724210,Computer Science and Engineering,GOBC,71.54
-1117,Janata Shikshan Prasarak Mandal (Un-Aided),111724210,Computer Science and Engineering,GSEBC,68
-1117,Janata Shikshan Prasarak Mandal (Un-Aided),111724210,Computer Science and Engineering,LOPEN,80.8
-1117,Janata Shikshan Prasarak Mandal (Un-Aided),111724210,Computer Science and Engineering,LSC,64.91
-1117,Janata Shikshan Prasarak Mandal (Un-Aided),111724210,Computer Science and Engineering,LOBC,73.37
-1117,Janata Shikshan Prasarak Mandal (Un-Aided),111735610,Electrical Engg[Electronics and Power],GOPEN,73.61
-1117,Janata Shikshan Prasarak Mandal (Un-Aided),111735610,Electrical Engg[Electronics and Power],LOPEN,72.06
-1117,Janata Shikshan Prasarak Mandal (Un-Aided),111735610,Electrical Engg[Electronics and Power],LSC,64.06
-1117,Janata Shikshan Prasarak Mandal (Un-Aided),111735610,Electrical Engg[Electronics and Power],LOBC,64.22
-1117,Janata Shikshan Prasarak Mandal (Un-Aided),111799510,Artificial Intelligence and Data Science,GOPEN,74.06
-1117,Janata Shikshan Prasarak Mandal (Un-Aided),111799510,Artificial Intelligence and Data Science,GOBC,57.08
-1117,Janata Shikshan Prasarak Mandal (Un-Aided),111799510,Artificial Intelligence and Data Science,LOPEN,68.13
+1117,"Janata Shikshan Prasarak Mandal (Un-Aided),Yavatmal",111719110,Civil Engineering,GOPEN,63.84
+1117,"Janata Shikshan Prasarak Mandal (Un-Aided),Yavatmal",111719110,Civil Engineering,GSC,55.16
+1117,"Janata Shikshan Prasarak Mandal (Un-Aided),Yavatmal",111724210,Computer Science and Engineering,GOPEN,72.4
+1117,"Janata Shikshan Prasarak Mandal (Un-Aided),Yavatmal",111724210,Computer Science and Engineering,GSC,70.06
+1117,"Janata Shikshan Prasarak Mandal (Un-Aided),Yavatmal",111724210,Computer Science and Engineering,GNTA,71.94
+1117,"Janata Shikshan Prasarak Mandal (Un-Aided),Yavatmal",111724210,Computer Science and Engineering,GOBC,71.54
+1117,"Janata Shikshan Prasarak Mandal (Un-Aided),Yavatmal",111724210,Computer Science and Engineering,GSEBC,68
+1117,"Janata Shikshan Prasarak Mandal (Un-Aided),Yavatmal",111724210,Computer Science and Engineering,LOPEN,80.8
+1117,"Janata Shikshan Prasarak Mandal (Un-Aided),Yavatmal",111724210,Computer Science and Engineering,LSC,64.91
+1117,"Janata Shikshan Prasarak Mandal (Un-Aided),Yavatmal",111724210,Computer Science and Engineering,LOBC,73.37
+1117,"Janata Shikshan Prasarak Mandal (Un-Aided),Yavatmal",111735610,Electrical Engg[Electronics and Power],GOPEN,73.61
+1117,"Janata Shikshan Prasarak Mandal (Un-Aided),Yavatmal",111735610,Electrical Engg[Electronics and Power],LOPEN,72.06
+1117,"Janata Shikshan Prasarak Mandal (Un-Aided),Yavatmal",111735610,Electrical Engg[Electronics and Power],LSC,64.06
+1117,"Janata Shikshan Prasarak Mandal (Un-Aided),Yavatmal",111735610,Electrical Engg[Electronics and Power],LOBC,64.22
+1117,"Janata Shikshan Prasarak Mandal (Un-Aided),Yavatmal",111799510,Artificial Intelligence and Data Science,GOPEN,74.06
+1117,"Janata Shikshan Prasarak Mandal (Un-Aided),Yavatmal",111799510,Artificial Intelligence and Data Science,GOBC,57.08
+1117,"Janata Shikshan Prasarak Mandal (Un-Aided),Yavatmal",111799510,Artificial Intelligence and Data Science,LOPEN,68.13
 1119,"Paramhansa Ramkrishna Maunibaba Shikshan Santhas , Anuradha Engineering College, Chikhali (Un-Aided)",111924210,Computer Science and Engineering,GOPEN,78.46
 1119,"Paramhansa Ramkrishna Maunibaba Shikshan Santhas , Anuradha Engineering College, Chikhali (Un-Aided)",111924210,Computer Science and Engineering,GSC,67.26
 1119,"Paramhansa Ramkrishna Maunibaba Shikshan Santhas , Anuradha Engineering College, Chikhali (Un-Aided)",111924210,Computer Science and Engineering,GSEBC,75.6
@@ -1593,58 +1593,58 @@ Institute Code,College Name,Choice Code,Course,Category,Percentage
 2282,"Aditya Education Trusts Mitthulalji Sarada Polytechnic, Nalwandi Road, Beed (Un-Aided)",228290010,Electronics and Computer Science,GOPEN,57.89
 2282,"Aditya Education Trusts Mitthulalji Sarada Polytechnic, Nalwandi Road, Beed (Un-Aided)",228290010,Electronics and Computer Science,LOPEN,66.8
 2282,"Aditya Education Trusts Mitthulalji Sarada Polytechnic, Nalwandi Road, Beed (Un-Aided)",228290010,Electronics and Computer Science,EWS,63.49
-2508,GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),250819110,Civil Engineering,GOPEN,63.68
-2508,GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),250819110,Civil Engineering,LOPEN,60.47
-2508,GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),250819110,Civil Engineering,EWS,69.42
-2508,GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),250824510,Computer Engineering,GOPEN,74.97
-2508,GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),250824510,Computer Engineering,GSC,70.47
-2508,GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),250824510,Computer Engineering,GNTB,68.91
-2508,GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),250824510,Computer Engineering,GOBC,66.3
-2508,GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),250824510,Computer Engineering,GSEBC,72.62
-2508,GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),250824510,Computer Engineering,LOPEN,78.74
-2508,GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),250824510,Computer Engineering,LSC,73.83
-2508,GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),250824510,Computer Engineering,LNTA,75.66
-2508,GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),250824510,Computer Engineering,LNTC,77.66
-2508,GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),250824510,Computer Engineering,LOBC,71.71
-2508,GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),250824510,Computer Engineering,EWS,74.97
-2508,GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),250829310,Electrical Engineering,GOPEN,65.56
-2508,GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),250829310,Electrical Engineering,GSC,59.44
-2508,GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),250829310,Electrical Engineering,GNTC,64.88
-2508,GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),250829310,Electrical Engineering,LOPEN,70.33
-2508,GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),250829310,Electrical Engineering,LSC,69.83
-2508,GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),250850310,Food Technology,LOPEN,63.37
-2508,GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),250861210,Mechanical Engineering,GOPEN,63.64
-2508,GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),250861210,Mechanical Engineering,LOPEN,68.12
-2508,GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),250891410,Safety and Fire Engineering,GOPEN,53.25
-2516,International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),251619110,Civil Engineering,GOPEN,53.95
-2516,International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),251619110,Civil Engineering,LOPEN,59.26
-2516,International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),251624210,Computer Science and Engineering,GOPEN,74.97
-2516,International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),251624210,Computer Science and Engineering,GSC,69.5
-2516,International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),251624210,Computer Science and Engineering,GNTA,69.43
-2516,International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),251624210,Computer Science and Engineering,GNTB,62
-2516,International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),251624210,Computer Science and Engineering,GNTC,67.89
-2516,International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),251624210,Computer Science and Engineering,GOBC,71.2
-2516,International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),251624210,Computer Science and Engineering,GSEBC,69.69
-2516,International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),251624210,Computer Science and Engineering,LOPEN,75.31
-2516,International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),251624210,Computer Science and Engineering,LSC,68.13
-2516,International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),251624210,Computer Science and Engineering,LOBC,71
-2516,International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),251624210,Computer Science and Engineering,LSEBC,69.77
-2516,International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),251624210,Computer Science and Engineering,EWS,64.91
-2516,International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),251629710,Electrical and Electronics Engineering,GOPEN,63.82
-2516,International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),251629710,Electrical and Electronics Engineering,GOBC,59.29
-2516,International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),251629710,Electrical and Electronics Engineering,LOPEN,64.39
-2516,International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),251661210,Mechanical Engineering,GOPEN,65.95
-2516,International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),251661210,Mechanical Engineering,GOBC,63.33
-2516,International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),251661210,Mechanical Engineering,LOPEN,83.64
-2516,International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),251692110,Artificial Intelligence and Machine Learning,GOPEN,71.2
-2516,International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),251692110,Artificial Intelligence and Machine Learning,GSC,66.17
-2516,International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),251692110,Artificial Intelligence and Machine Learning,GNTB,69.66
-2516,International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),251692110,Artificial Intelligence and Machine Learning,GOBC,61.6
-2516,International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),251692110,Artificial Intelligence and Machine Learning,GSEBC,68.46
-2516,International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),251692110,Artificial Intelligence and Machine Learning,LOPEN,69.66
-2516,International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),251692110,Artificial Intelligence and Machine Learning,LSC,67.37
-2516,International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),251692110,Artificial Intelligence and Machine Learning,LOBC,69.43
-2516,International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),251692110,Artificial Intelligence and Machine Learning,EWS,57.03
+2508,"GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),Nanded",250819110,Civil Engineering,GOPEN,63.68
+2508,"GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),Nanded",250819110,Civil Engineering,LOPEN,60.47
+2508,"GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),Nanded",250819110,Civil Engineering,EWS,69.42
+2508,"GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),Nanded",250824510,Computer Engineering,GOPEN,74.97
+2508,"GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),Nanded",250824510,Computer Engineering,GSC,70.47
+2508,"GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),Nanded",250824510,Computer Engineering,GNTB,68.91
+2508,"GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),Nanded",250824510,Computer Engineering,GOBC,66.3
+2508,"GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),Nanded",250824510,Computer Engineering,GSEBC,72.62
+2508,"GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),Nanded",250824510,Computer Engineering,LOPEN,78.74
+2508,"GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),Nanded",250824510,Computer Engineering,LSC,73.83
+2508,"GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),Nanded",250824510,Computer Engineering,LNTA,75.66
+2508,"GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),Nanded",250824510,Computer Engineering,LNTC,77.66
+2508,"GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),Nanded",250824510,Computer Engineering,LOBC,71.71
+2508,"GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),Nanded",250824510,Computer Engineering,EWS,74.97
+2508,"GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),Nanded",250829310,Electrical Engineering,GOPEN,65.56
+2508,"GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),Nanded",250829310,Electrical Engineering,GSC,59.44
+2508,"GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),Nanded",250829310,Electrical Engineering,GNTC,64.88
+2508,"GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),Nanded",250829310,Electrical Engineering,LOPEN,70.33
+2508,"GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),Nanded",250829310,Electrical Engineering,LSC,69.83
+2508,"GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),Nanded",250850310,Food Technology,LOPEN,63.37
+2508,"GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),Nanded",250861210,Mechanical Engineering,GOPEN,63.64
+2508,"GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),Nanded",250861210,Mechanical Engineering,LOPEN,68.12
+2508,"GRAMIN TECHNICAL AND MANAGEMENT CAMPUS NANDED. (Un-Aided),Nanded",250891410,Safety and Fire Engineering,GOPEN,53.25
+2516,"International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),Chhatrapati Sambhajinagar",251619110,Civil Engineering,GOPEN,53.95
+2516,"International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),Chhatrapati Sambhajinagar",251619110,Civil Engineering,LOPEN,59.26
+2516,"International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),Chhatrapati Sambhajinagar",251624210,Computer Science and Engineering,GOPEN,74.97
+2516,"International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),Chhatrapati Sambhajinagar",251624210,Computer Science and Engineering,GSC,69.5
+2516,"International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),Chhatrapati Sambhajinagar",251624210,Computer Science and Engineering,GNTA,69.43
+2516,"International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),Chhatrapati Sambhajinagar",251624210,Computer Science and Engineering,GNTB,62
+2516,"International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),Chhatrapati Sambhajinagar",251624210,Computer Science and Engineering,GNTC,67.89
+2516,"International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),Chhatrapati Sambhajinagar",251624210,Computer Science and Engineering,GOBC,71.2
+2516,"International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),Chhatrapati Sambhajinagar",251624210,Computer Science and Engineering,GSEBC,69.69
+2516,"International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),Chhatrapati Sambhajinagar",251624210,Computer Science and Engineering,LOPEN,75.31
+2516,"International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),Chhatrapati Sambhajinagar",251624210,Computer Science and Engineering,LSC,68.13
+2516,"International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),Chhatrapati Sambhajinagar",251624210,Computer Science and Engineering,LOBC,71
+2516,"International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),Chhatrapati Sambhajinagar",251624210,Computer Science and Engineering,LSEBC,69.77
+2516,"International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),Chhatrapati Sambhajinagar",251624210,Computer Science and Engineering,EWS,64.91
+2516,"International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),Chhatrapati Sambhajinagar",251629710,Electrical and Electronics Engineering,GOPEN,63.82
+2516,"International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),Chhatrapati Sambhajinagar",251629710,Electrical and Electronics Engineering,GOBC,59.29
+2516,"International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),Chhatrapati Sambhajinagar",251629710,Electrical and Electronics Engineering,LOPEN,64.39
+2516,"International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),Chhatrapati Sambhajinagar",251661210,Mechanical Engineering,GOPEN,65.95
+2516,"International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),Chhatrapati Sambhajinagar",251661210,Mechanical Engineering,GOBC,63.33
+2516,"International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),Chhatrapati Sambhajinagar",251661210,Mechanical Engineering,LOPEN,83.64
+2516,"International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),Chhatrapati Sambhajinagar",251692110,Artificial Intelligence and Machine Learning,GOPEN,71.2
+2516,"International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),Chhatrapati Sambhajinagar",251692110,Artificial Intelligence and Machine Learning,GSC,66.17
+2516,"International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),Chhatrapati Sambhajinagar",251692110,Artificial Intelligence and Machine Learning,GNTB,69.66
+2516,"International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),Chhatrapati Sambhajinagar",251692110,Artificial Intelligence and Machine Learning,GOBC,61.6
+2516,"International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),Chhatrapati Sambhajinagar",251692110,Artificial Intelligence and Machine Learning,GSEBC,68.46
+2516,"International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),Chhatrapati Sambhajinagar",251692110,Artificial Intelligence and Machine Learning,LOPEN,69.66
+2516,"International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),Chhatrapati Sambhajinagar",251692110,Artificial Intelligence and Machine Learning,LSC,67.37
+2516,"International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),Chhatrapati Sambhajinagar",251692110,Artificial Intelligence and Machine Learning,LOBC,69.43
+2516,"International Centre Of Excellence In Engineering and Management (ICEEM) (Un-Aided),Chhatrapati Sambhajinagar",251692110,Artificial Intelligence and Machine Learning,EWS,57.03
 2522,"STMEIs Sandipani Technical Campus-Faculty of Engineering, Latur. (Un-Aided)",252219110,Civil Engineering,GOPEN,66.31
 2522,"STMEIs Sandipani Technical Campus-Faculty of Engineering, Latur. (Un-Aided)",252219110,Civil Engineering,GSC,64.11
 2522,"STMEIs Sandipani Technical Campus-Faculty of Engineering, Latur. (Un-Aided)",252219110,Civil Engineering,GST,64.61
@@ -1740,36 +1740,36 @@ Institute Code,College Name,Choice Code,Course,Category,Percentage
 2533,"CSMSS Chh. Shahu College of Engineering, Chhatrapati Sambhajinagar (Un-Aided)",253399510,Artificial Intelligence and Data Science,LSC,79.77
 2533,"CSMSS Chh. Shahu College of Engineering, Chhatrapati Sambhajinagar (Un-Aided)",253399510,Artificial Intelligence and Data Science,LOBC,82.4
 2533,"CSMSS Chh. Shahu College of Engineering, Chhatrapati Sambhajinagar (Un-Aided)",253399510,Artificial Intelligence and Data Science,EWS,80.06
-2641,Dr. V.K. Patil College of Engineering & Technology (Un-Aided),264119110,Civil Engineering,GOPEN,75.37
-2641,Dr. V.K. Patil College of Engineering & Technology (Un-Aided),264119110,Civil Engineering,GSC,63.16
-2641,Dr. V.K. Patil College of Engineering & Technology (Un-Aided),264119110,Civil Engineering,GNTC,70.32
-2641,Dr. V.K. Patil College of Engineering & Technology (Un-Aided),264119110,Civil Engineering,GOBC,64.47
-2641,Dr. V.K. Patil College of Engineering & Technology (Un-Aided),264119110,Civil Engineering,LOPEN,69
-2641,Dr. V.K. Patil College of Engineering & Technology (Un-Aided),264119110,Civil Engineering,EWS,76.26
-2641,Dr. V.K. Patil College of Engineering & Technology (Un-Aided),264124210,Computer Science and Engineering,GOPEN,68
-2641,Dr. V.K. Patil College of Engineering & Technology (Un-Aided),264124210,Computer Science and Engineering,GSC,63.88
-2641,Dr. V.K. Patil College of Engineering & Technology (Un-Aided),264124210,Computer Science and Engineering,GOBC,66.63
-2641,Dr. V.K. Patil College of Engineering & Technology (Un-Aided),264124210,Computer Science and Engineering,LOPEN,70.82
-2641,Dr. V.K. Patil College of Engineering & Technology (Un-Aided),264124210,Computer Science and Engineering,PWD-O,58.23
-2641,Dr. V.K. Patil College of Engineering & Technology (Un-Aided),264124210,Computer Science and Engineering,EWS,69.2
-2641,Dr. V.K. Patil College of Engineering & Technology (Un-Aided),264129310,Electrical Engineering,GOPEN,71.28
-2641,Dr. V.K. Patil College of Engineering & Technology (Un-Aided),264129310,Electrical Engineering,GSC,66.78
-2641,Dr. V.K. Patil College of Engineering & Technology (Un-Aided),264129310,Electrical Engineering,GST,70
-2641,Dr. V.K. Patil College of Engineering & Technology (Un-Aided),264129310,Electrical Engineering,GNTA,59.9
-2641,Dr. V.K. Patil College of Engineering & Technology (Un-Aided),264129310,Electrical Engineering,GNTC,71.11
-2641,Dr. V.K. Patil College of Engineering & Technology (Un-Aided),264129310,Electrical Engineering,GNTD,71
-2641,Dr. V.K. Patil College of Engineering & Technology (Un-Aided),264129310,Electrical Engineering,GOBC,65.09
-2641,Dr. V.K. Patil College of Engineering & Technology (Un-Aided),264129310,Electrical Engineering,LOPEN,54.29
-2641,Dr. V.K. Patil College of Engineering & Technology (Un-Aided),264129310,Electrical Engineering,EWS,67.44
-2641,Dr. V.K. Patil College of Engineering & Technology (Un-Aided),264161210,Mechanical Engineering,GOPEN,72.87
-2641,Dr. V.K. Patil College of Engineering & Technology (Un-Aided),264161210,Mechanical Engineering,GNTB,71.9
-2641,Dr. V.K. Patil College of Engineering & Technology (Un-Aided),264161210,Mechanical Engineering,GOBC,68.87
-2641,Dr. V.K. Patil College of Engineering & Technology (Un-Aided),264161210,Mechanical Engineering,LOPEN,65.54
-2641,Dr. V.K. Patil College of Engineering & Technology (Un-Aided),264199710,Artificial Intelligence,GOPEN,72.4
-2641,Dr. V.K. Patil College of Engineering & Technology (Un-Aided),264199710,Artificial Intelligence,GNTD,70.56
-2641,Dr. V.K. Patil College of Engineering & Technology (Un-Aided),264199710,Artificial Intelligence,GOBC,68.86
-2641,Dr. V.K. Patil College of Engineering & Technology (Un-Aided),264199710,Artificial Intelligence,GSEBC,71.26
-2641,Dr. V.K. Patil College of Engineering & Technology (Un-Aided),264199710,Artificial Intelligence,LOPEN,74.11
+2641,"Dr. V.K. Patil College of Engineering & Technology (Un-Aided),Dharashiv",264119110,Civil Engineering,GOPEN,75.37
+2641,"Dr. V.K. Patil College of Engineering & Technology (Un-Aided),Dharashiv",264119110,Civil Engineering,GSC,63.16
+2641,"Dr. V.K. Patil College of Engineering & Technology (Un-Aided),Dharashiv",264119110,Civil Engineering,GNTC,70.32
+2641,"Dr. V.K. Patil College of Engineering & Technology (Un-Aided),Dharashiv",264119110,Civil Engineering,GOBC,64.47
+2641,"Dr. V.K. Patil College of Engineering & Technology (Un-Aided),Dharashiv",264119110,Civil Engineering,LOPEN,69
+2641,"Dr. V.K. Patil College of Engineering & Technology (Un-Aided),Dharashiv",264119110,Civil Engineering,EWS,76.26
+2641,"Dr. V.K. Patil College of Engineering & Technology (Un-Aided),Dharashiv",264124210,Computer Science and Engineering,GOPEN,68
+2641,"Dr. V.K. Patil College of Engineering & Technology (Un-Aided),Dharashiv",264124210,Computer Science and Engineering,GSC,63.88
+2641,"Dr. V.K. Patil College of Engineering & Technology (Un-Aided),Dharashiv",264124210,Computer Science and Engineering,GOBC,66.63
+2641,"Dr. V.K. Patil College of Engineering & Technology (Un-Aided),Dharashiv",264124210,Computer Science and Engineering,LOPEN,70.82
+2641,"Dr. V.K. Patil College of Engineering & Technology (Un-Aided),Dharashiv",264124210,Computer Science and Engineering,PWD-O,58.23
+2641,"Dr. V.K. Patil College of Engineering & Technology (Un-Aided),Dharashiv",264124210,Computer Science and Engineering,EWS,69.2
+2641,"Dr. V.K. Patil College of Engineering & Technology (Un-Aided),Dharashiv",264129310,Electrical Engineering,GOPEN,71.28
+2641,"Dr. V.K. Patil College of Engineering & Technology (Un-Aided),Dharashiv",264129310,Electrical Engineering,GSC,66.78
+2641,"Dr. V.K. Patil College of Engineering & Technology (Un-Aided),Dharashiv",264129310,Electrical Engineering,GST,70
+2641,"Dr. V.K. Patil College of Engineering & Technology (Un-Aided),Dharashiv",264129310,Electrical Engineering,GNTA,59.9
+2641,"Dr. V.K. Patil College of Engineering & Technology (Un-Aided),Dharashiv",264129310,Electrical Engineering,GNTC,71.11
+2641,"Dr. V.K. Patil College of Engineering & Technology (Un-Aided),Dharashiv",264129310,Electrical Engineering,GNTD,71
+2641,"Dr. V.K. Patil College of Engineering & Technology (Un-Aided),Dharashiv",264129310,Electrical Engineering,GOBC,65.09
+2641,"Dr. V.K. Patil College of Engineering & Technology (Un-Aided),Dharashiv",264129310,Electrical Engineering,LOPEN,54.29
+2641,"Dr. V.K. Patil College of Engineering & Technology (Un-Aided),Dharashiv",264129310,Electrical Engineering,EWS,67.44
+2641,"Dr. V.K. Patil College of Engineering & Technology (Un-Aided),Dharashiv",264161210,Mechanical Engineering,GOPEN,72.87
+2641,"Dr. V.K. Patil College of Engineering & Technology (Un-Aided),Dharashiv",264161210,Mechanical Engineering,GNTB,71.9
+2641,"Dr. V.K. Patil College of Engineering & Technology (Un-Aided),Dharashiv",264161210,Mechanical Engineering,GOBC,68.87
+2641,"Dr. V.K. Patil College of Engineering & Technology (Un-Aided),Dharashiv",264161210,Mechanical Engineering,LOPEN,65.54
+2641,"Dr. V.K. Patil College of Engineering & Technology (Un-Aided),Dharashiv",264199710,Artificial Intelligence,GOPEN,72.4
+2641,"Dr. V.K. Patil College of Engineering & Technology (Un-Aided),Dharashiv",264199710,Artificial Intelligence,GNTD,70.56
+2641,"Dr. V.K. Patil College of Engineering & Technology (Un-Aided),Dharashiv",264199710,Artificial Intelligence,GOBC,68.86
+2641,"Dr. V.K. Patil College of Engineering & Technology (Un-Aided),Dharashiv",264199710,Artificial Intelligence,GSEBC,71.26
+2641,"Dr. V.K. Patil College of Engineering & Technology (Un-Aided),Dharashiv",264199710,Artificial Intelligence,LOPEN,74.11
 3012,"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai (Government-Aided Autonomous)",301219110,Civil Engineering,GOPEN,96.05
 3012,"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai (Government-Aided Autonomous)",301219110,Civil Engineering,GST,85.95
 3012,"Veermata Jijabai Technological Institute(VJTI), Matunga, Mumbai (Government-Aided Autonomous)",301219110,Civil Engineering,GOBC,95.26
@@ -3008,24 +3008,24 @@ Institute Code,College Name,Choice Code,Course,Category,Percentage
 3201,"Rizvi Education Societys Rizvi College of Engineering, Bandra,Mumbai (Un-Aided Religious Minority - Muslim)",320161210,Mechanical Engineering,MI,58.26
 3201,"Rizvi Education Societys Rizvi College of Engineering, Bandra,Mumbai (Un-Aided Religious Minority - Muslim)",320190010,Electronics and Computer Science,MI,70.25
 3201,"Rizvi Education Societys Rizvi College of Engineering, Bandra,Mumbai (Un-Aided Religious Minority - Muslim)",320199510,Artificial Intelligence and Data Science,MI,82.06
-3202,Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),320224510,Computer Engineering,GOPEN,76.63
-3202,Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),320224510,Computer Engineering,GNTB,69.6
-3202,Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),320224510,Computer Engineering,GNTC,72.4
-3202,Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),320224510,Computer Engineering,GOBC,71.94
-3202,Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),320224510,Computer Engineering,GSEBC,65.26
-3202,Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),320224510,Computer Engineering,LOPEN,80.11
-3202,Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),320224510,Computer Engineering,LSC,64.23
-3202,Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),320224510,Computer Engineering,LOBC,78.11
-3202,Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),320224510,Computer Engineering,EWS,78.8
-3202,Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),320260210,Automobile Engineering,GOPEN,53.33
-3202,Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),320260210,Automobile Engineering,EWS,75.88
-3202,Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),320261210,Mechanical Engineering,GOPEN,68.21
-3202,Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),320261210,Mechanical Engineering,GSC,56.24
-3202,Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),320261210,Mechanical Engineering,GOBC,64.72
-3202,Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),320261210,Mechanical Engineering,LOPEN,61.44
-3202,Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),320290010,Electronics and Computer Science,GOPEN,68.47
-3202,Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),320290010,Electronics and Computer Science,GOBC,64.94
-3202,Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),320290010,Electronics and Computer Science,LOPEN,61.41
+3202,"Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),Ratnagiri",320224510,Computer Engineering,GOPEN,76.63
+3202,"Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),Ratnagiri",320224510,Computer Engineering,GNTB,69.6
+3202,"Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),Ratnagiri",320224510,Computer Engineering,GNTC,72.4
+3202,"Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),Ratnagiri",320224510,Computer Engineering,GOBC,71.94
+3202,"Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),Ratnagiri",320224510,Computer Engineering,GSEBC,65.26
+3202,"Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),Ratnagiri",320224510,Computer Engineering,LOPEN,80.11
+3202,"Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),Ratnagiri",320224510,Computer Engineering,LSC,64.23
+3202,"Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),Ratnagiri",320224510,Computer Engineering,LOBC,78.11
+3202,"Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),Ratnagiri",320224510,Computer Engineering,EWS,78.8
+3202,"Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),Ratnagiri",320260210,Automobile Engineering,GOPEN,53.33
+3202,"Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),Ratnagiri",320260210,Automobile Engineering,EWS,75.88
+3202,"Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),Ratnagiri",320261210,Mechanical Engineering,GOPEN,68.21
+3202,"Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),Ratnagiri",320261210,Mechanical Engineering,GSC,56.24
+3202,"Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),Ratnagiri",320261210,Mechanical Engineering,GOBC,64.72
+3202,"Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),Ratnagiri",320261210,Mechanical Engineering,LOPEN,61.44
+3202,"Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),Ratnagiri",320290010,Electronics and Computer Science,GOPEN,68.47
+3202,"Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),Ratnagiri",320290010,Electronics and Computer Science,GOBC,64.94
+3202,"Rajendra Mane College of Engineering & Technology Ambav Deorukh (Un-Aided),Ratnagiri",320290010,Electronics and Computer Science,LOPEN,61.41
 3203,"Atharva College of Engineering,Malad(West),Mumbai (Un-Aided)",320324510,Computer Engineering,GOPEN,88.06
 3203,"Atharva College of Engineering,Malad(West),Mumbai (Un-Aided)",320324510,Computer Engineering,GSC,87.89
 3203,"Atharva College of Engineering,Malad(West),Mumbai (Un-Aided)",320324510,Computer Engineering,GNTA,84.8
@@ -3133,18 +3133,18 @@ Institute Code,College Name,Choice Code,Course,Category,Percentage
 3208,"Don Bosco Institute of Technology, Mumbai (Un-Aided Religious Minority - Christian( Roman Catholics))",320861210,Mechanical Engineering,GOPEN,80.67
 3208,"Don Bosco Institute of Technology, Mumbai (Un-Aided Religious Minority - Christian( Roman Catholics))",320861210,Mechanical Engineering,LOPEN,68.89
 3208,"Don Bosco Institute of Technology, Mumbai (Un-Aided Religious Minority - Christian( Roman Catholics))",320861210,Mechanical Engineering,MI,65.69
-3209,K J Somaiya Institute of Technology (Un-Aided Autonomous Linguistic Minority - Gujarathi),320924510,Computer Engineering,GOPEN,92.34
-3209,K J Somaiya Institute of Technology (Un-Aided Autonomous Linguistic Minority - Gujarathi),320924510,Computer Engineering,LOPEN,92.07
-3209,K J Somaiya Institute of Technology (Un-Aided Autonomous Linguistic Minority - Gujarathi),320924510,Computer Engineering,MI,86.38
-3209,K J Somaiya Institute of Technology (Un-Aided Autonomous Linguistic Minority - Gujarathi),320924610,Information Technology,GOPEN,91
-3209,K J Somaiya Institute of Technology (Un-Aided Autonomous Linguistic Minority - Gujarathi),320924610,Information Technology,LOPEN,91.19
-3209,K J Somaiya Institute of Technology (Un-Aided Autonomous Linguistic Minority - Gujarathi),320924610,Information Technology,MI,85.71
-3209,K J Somaiya Institute of Technology (Un-Aided Autonomous Linguistic Minority - Gujarathi),320937210,Electronics and Telecommunication Engg,GOPEN,81.42
-3209,K J Somaiya Institute of Technology (Un-Aided Autonomous Linguistic Minority - Gujarathi),320937210,Electronics and Telecommunication Engg,LOPEN,83.41
-3209,K J Somaiya Institute of Technology (Un-Aided Autonomous Linguistic Minority - Gujarathi),320937210,Electronics and Telecommunication Engg,MI,68.36
-3209,K J Somaiya Institute of Technology (Un-Aided Autonomous Linguistic Minority - Gujarathi),320999510,Artificial Intelligence and Data Science,GOPEN,90
-3209,K J Somaiya Institute of Technology (Un-Aided Autonomous Linguistic Minority - Gujarathi),320999510,Artificial Intelligence and Data Science,LOPEN,90.46
-3209,K J Somaiya Institute of Technology (Un-Aided Autonomous Linguistic Minority - Gujarathi),320999510,Artificial Intelligence and Data Science,MI,84.5
+3209,"K J Somaiya Institute of Technology (Un-Aided Autonomous Linguistic Minority - Gujarathi),Mumbai",320924510,Computer Engineering,GOPEN,92.34
+3209,"K J Somaiya Institute of Technology (Un-Aided Autonomous Linguistic Minority - Gujarathi),Mumbai",320924510,Computer Engineering,LOPEN,92.07
+3209,"K J Somaiya Institute of Technology (Un-Aided Autonomous Linguistic Minority - Gujarathi),Mumbai",320924510,Computer Engineering,MI,86.38
+3209,"K J Somaiya Institute of Technology (Un-Aided Autonomous Linguistic Minority - Gujarathi),Mumbai",320924610,Information Technology,GOPEN,91
+3209,"K J Somaiya Institute of Technology (Un-Aided Autonomous Linguistic Minority - Gujarathi),Mumbai",320924610,Information Technology,LOPEN,91.19
+3209,"K J Somaiya Institute of Technology (Un-Aided Autonomous Linguistic Minority - Gujarathi),Mumbai",320924610,Information Technology,MI,85.71
+3209,"K J Somaiya Institute of Technology (Un-Aided Autonomous Linguistic Minority - Gujarathi),Mumbai",320937210,Electronics and Telecommunication Engg,GOPEN,81.42
+3209,"K J Somaiya Institute of Technology (Un-Aided Autonomous Linguistic Minority - Gujarathi),Mumbai",320937210,Electronics and Telecommunication Engg,LOPEN,83.41
+3209,"K J Somaiya Institute of Technology (Un-Aided Autonomous Linguistic Minority - Gujarathi),Mumbai",320937210,Electronics and Telecommunication Engg,MI,68.36
+3209,"K J Somaiya Institute of Technology (Un-Aided Autonomous Linguistic Minority - Gujarathi),Mumbai",320999510,Artificial Intelligence and Data Science,GOPEN,90
+3209,"K J Somaiya Institute of Technology (Un-Aided Autonomous Linguistic Minority - Gujarathi),Mumbai",320999510,Artificial Intelligence and Data Science,LOPEN,90.46
+3209,"K J Somaiya Institute of Technology (Un-Aided Autonomous Linguistic Minority - Gujarathi),Mumbai",320999510,Artificial Intelligence and Data Science,MI,84.5
 3210,"Excelsior Education Societys K.C. College of Engineering and Management Studies and Research, Kopri, Thane (E) (Un-Aided Linguistic Minority - Punjabi)",321024510,Computer Engineering,GOPEN,86.4
 3210,"Excelsior Education Societys K.C. College of Engineering and Management Studies and Research, Kopri, Thane (E) (Un-Aided Linguistic Minority - Punjabi)",321024510,Computer Engineering,LOPEN,85.2
 3210,"Excelsior Education Societys K.C. College of Engineering and Management Studies and Research, Kopri, Thane (E) (Un-Aided Linguistic Minority - Punjabi)",321024510,Computer Engineering,MI,67.26
@@ -3307,33 +3307,33 @@ Institute Code,College Name,Choice Code,Course,Category,Percentage
 3219,"Koti Vidya Charitable Trusts Smt. Alamuri Ratnamala Institute of Engineering and Technology, Sapgaon, Tal. Shahapur (Un-Aided Linguistic Minority - Hindi)",321991110,Computer Science and Engineering(Artificial Intelligence and Machine Learning),GOPEN,71.94
 3219,"Koti Vidya Charitable Trusts Smt. Alamuri Ratnamala Institute of Engineering and Technology, Sapgaon, Tal. Shahapur (Un-Aided Linguistic Minority - Hindi)",321991110,Computer Science and Engineering(Artificial Intelligence and Machine Learning),LOPEN,72.65
 3219,"Koti Vidya Charitable Trusts Smt. Alamuri Ratnamala Institute of Engineering and Technology, Sapgaon, Tal. Shahapur (Un-Aided Linguistic Minority - Hindi)",321991110,Computer Science and Engineering(Artificial Intelligence and Machine Learning),MI,73.47
-3220,Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),322019110,Civil Engineering,GOPEN,51.46
-3220,Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),322019110,Civil Engineering,LOPEN,69.89
-3220,Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),322024510,Computer Engineering,GOPEN,72.56
-3220,Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),322024510,Computer Engineering,GSC,66.44
-3220,Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),322024510,Computer Engineering,GOBC,70.4
-3220,Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),322024510,Computer Engineering,GSEBC,72.34
-3220,Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),322024510,Computer Engineering,LOPEN,67.89
-3220,Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),322024510,Computer Engineering,LOBC,60.74
-3220,Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),322024510,Computer Engineering,EWS,74.97
-3220,Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),322024610,Information Technology,GOPEN,70
-3220,Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),322024610,Information Technology,GSC,55.5
-3220,Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),322024610,Information Technology,GOBC,65.09
-3220,Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),322024610,Information Technology,LOPEN,64.8
-3220,Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),322025210,Cyber Security,GOPEN,68
-3220,Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),322025210,Cyber Security,GSC,62.59
-3220,Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),322025210,Cyber Security,GNTD,62.29
-3220,Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),322025210,Cyber Security,GOBC,63.83
-3220,Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),322025210,Cyber Security,LOPEN,73.81
-3220,Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),322025210,Cyber Security,LSC,73
-3220,Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),322037210,Electronics and Telecommunication Engg,GOPEN,65.33
-3220,Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),322037210,Electronics and Telecommunication Engg,LOPEN,61.82
-3220,Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),322061210,Mechanical Engineering,GOPEN,57.29
-3220,Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),322061210,Mechanical Engineering,EWS,74.26
-3220,Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),322092110,Artificial Intelligence and Machine Learning,GOPEN,67.31
-3220,Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),322092110,Artificial Intelligence and Machine Learning,GSC,52.94
-3220,Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),322092110,Artificial Intelligence and Machine Learning,GOBC,66
-3220,Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),322092110,Artificial Intelligence and Machine Learning,LOPEN,62.41
+3220,"Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),Raigad",322019110,Civil Engineering,GOPEN,51.46
+3220,"Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),Raigad",322019110,Civil Engineering,LOPEN,69.89
+3220,"Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),Raigad",322024510,Computer Engineering,GOPEN,72.56
+3220,"Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),Raigad",322024510,Computer Engineering,GSC,66.44
+3220,"Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),Raigad",322024510,Computer Engineering,GOBC,70.4
+3220,"Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),Raigad",322024510,Computer Engineering,GSEBC,72.34
+3220,"Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),Raigad",322024510,Computer Engineering,LOPEN,67.89
+3220,"Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),Raigad",322024510,Computer Engineering,LOBC,60.74
+3220,"Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),Raigad",322024510,Computer Engineering,EWS,74.97
+3220,"Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),Raigad",322024610,Information Technology,GOPEN,70
+3220,"Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),Raigad",322024610,Information Technology,GSC,55.5
+3220,"Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),Raigad",322024610,Information Technology,GOBC,65.09
+3220,"Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),Raigad",322024610,Information Technology,LOPEN,64.8
+3220,"Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),Raigad",322025210,Cyber Security,GOPEN,68
+3220,"Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),Raigad",322025210,Cyber Security,GSC,62.59
+3220,"Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),Raigad",322025210,Cyber Security,GNTD,62.29
+3220,"Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),Raigad",322025210,Cyber Security,GOBC,63.83
+3220,"Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),Raigad",322025210,Cyber Security,LOPEN,73.81
+3220,"Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),Raigad",322025210,Cyber Security,LSC,73
+3220,"Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),Raigad",322037210,Electronics and Telecommunication Engg,GOPEN,65.33
+3220,"Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),Raigad",322037210,Electronics and Telecommunication Engg,LOPEN,61.82
+3220,"Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),Raigad",322061210,Mechanical Engineering,GOPEN,57.29
+3220,"Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),Raigad",322061210,Mechanical Engineering,EWS,74.26
+3220,"Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),Raigad",322092110,Artificial Intelligence and Machine Learning,GOPEN,67.31
+3220,"Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),Raigad",322092110,Artificial Intelligence and Machine Learning,GSC,52.94
+3220,"Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),Raigad",322092110,Artificial Intelligence and Machine Learning,GOBC,66
+3220,"Yadavrao Tasgaonkar College of Engineering & Management (Un-Aided),Raigad",322092110,Artificial Intelligence and Machine Learning,LOPEN,62.41
 3221,"Late Shri. Vishnu Waman Thakur Charitable Trust, Viva Institute of Technology, Shirgaon (Un-Aided)",322119110,Civil Engineering,GOPEN,64.61
 3221,"Late Shri. Vishnu Waman Thakur Charitable Trust, Viva Institute of Technology, Shirgaon (Un-Aided)",322119110,Civil Engineering,GOBC,55.11
 3221,"Late Shri. Vishnu Waman Thakur Charitable Trust, Viva Institute of Technology, Shirgaon (Un-Aided)",322119110,Civil Engineering,LOPEN,63
@@ -4455,44 +4455,44 @@ Institute Code,College Name,Choice Code,Course,Category,Percentage
 4151,"Vidarbha Bahu-Uddeshiya Shikshan Sansthas Tulshiramji Gaikwad Patil College of Engineering & Technology, Nagpur (Un-Aided Autonomous)",415191210,Computer Science and Engineering(Data Science),LOPEN,74.11
 4151,"Vidarbha Bahu-Uddeshiya Shikshan Sansthas Tulshiramji Gaikwad Patil College of Engineering & Technology, Nagpur (Un-Aided Autonomous)",415191210,Computer Science and Engineering(Data Science),LOBC,70.4
 4151,"Vidarbha Bahu-Uddeshiya Shikshan Sansthas Tulshiramji Gaikwad Patil College of Engineering & Technology, Nagpur (Un-Aided Autonomous)",415191210,Computer Science and Engineering(Data Science),EWS,65.09
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416319110,Civil Engineering,GOPEN,75.78
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416319110,Civil Engineering,GSC,69.21
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416319110,Civil Engineering,GST,60.85
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416319110,Civil Engineering,GOBC,68.63
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416319110,Civil Engineering,LOPEN,76.79
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416319110,Civil Engineering,LOBC,73.89
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416324210,Computer Science and Engineering,GOPEN,80.97
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416324210,Computer Science and Engineering,GSC,80.4
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416324210,Computer Science and Engineering,GST,72.63
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416324210,Computer Science and Engineering,GOBC,76.4
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416324210,Computer Science and Engineering,GSEBC,79.14
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416324210,Computer Science and Engineering,LOPEN,83.66
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416324210,Computer Science and Engineering,LSC,76.91
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416324210,Computer Science and Engineering,LNTA,75.28
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416324210,Computer Science and Engineering,EWS,73.6
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416329310,Electrical Engineering,GOPEN,74.39
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416329310,Electrical Engineering,GSC,73.39
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416329310,Electrical Engineering,GOBC,69.78
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416329310,Electrical Engineering,LOPEN,75
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416329310,Electrical Engineering,LST,69.22
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416337010,Electronics and Communication Engineering,GOPEN,75.94
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416337010,Electronics and Communication Engineering,GST,73.53
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416337010,Electronics and Communication Engineering,GOBC,75.18
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416337010,Electronics and Communication Engineering,LOPEN,82.29
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416337010,Electronics and Communication Engineering,LSC,67
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416337010,Electronics and Communication Engineering,LOBC,81.18
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416361210,Mechanical Engineering,GOPEN,61.59
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416370110,Mining Engineering,GOPEN,94.78
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416370110,Mining Engineering,GSC,91.13
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416370110,Mining Engineering,GOBC,81.91
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416370110,Mining Engineering,LOPEN,85.3
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416370110,Mining Engineering,LST,83.67
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416370110,Mining Engineering,LNTC,72
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416370110,Mining Engineering,LOBC,76.87
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416370110,Mining Engineering,EWS,70.61
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416391210,Computer Science and Engineering(Data Science),GOPEN,77.66
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416391210,Computer Science and Engineering(Data Science),GSC,73.89
-4163,Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),416391210,Computer Science and Engineering(Data Science),LOBC,74.34
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416319110,Civil Engineering,GOPEN,75.78
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416319110,Civil Engineering,GSC,69.21
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416319110,Civil Engineering,GST,60.85
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416319110,Civil Engineering,GOBC,68.63
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416319110,Civil Engineering,LOPEN,76.79
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416319110,Civil Engineering,LOBC,73.89
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416324210,Computer Science and Engineering,GOPEN,80.97
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416324210,Computer Science and Engineering,GSC,80.4
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416324210,Computer Science and Engineering,GST,72.63
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416324210,Computer Science and Engineering,GOBC,76.4
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416324210,Computer Science and Engineering,GSEBC,79.14
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416324210,Computer Science and Engineering,LOPEN,83.66
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416324210,Computer Science and Engineering,LSC,76.91
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416324210,Computer Science and Engineering,LNTA,75.28
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416324210,Computer Science and Engineering,EWS,73.6
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416329310,Electrical Engineering,GOPEN,74.39
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416329310,Electrical Engineering,GSC,73.39
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416329310,Electrical Engineering,GOBC,69.78
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416329310,Electrical Engineering,LOPEN,75
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416329310,Electrical Engineering,LST,69.22
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416337010,Electronics and Communication Engineering,GOPEN,75.94
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416337010,Electronics and Communication Engineering,GST,73.53
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416337010,Electronics and Communication Engineering,GOBC,75.18
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416337010,Electronics and Communication Engineering,LOPEN,82.29
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416337010,Electronics and Communication Engineering,LSC,67
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416337010,Electronics and Communication Engineering,LOBC,81.18
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416361210,Mechanical Engineering,GOPEN,61.59
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416370110,Mining Engineering,GOPEN,94.78
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416370110,Mining Engineering,GSC,91.13
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416370110,Mining Engineering,GOBC,81.91
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416370110,Mining Engineering,LOPEN,85.3
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416370110,Mining Engineering,LST,83.67
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416370110,Mining Engineering,LNTC,72
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416370110,Mining Engineering,LOBC,76.87
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416370110,Mining Engineering,EWS,70.61
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416391210,Computer Science and Engineering(Data Science),GOPEN,77.66
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416391210,Computer Science and Engineering(Data Science),GSC,73.89
+4163,"Rajiv Gandhi College of Engineering Research & Technology Chandrapur (Un-Aided),Chandrapur",416391210,Computer Science and Engineering(Data Science),LOBC,74.34
 4167,"Yeshwantrao Chavan College of Engineering,Wanadongri, Nagpur (Un-Aided Autonomous)",416719110,Civil Engineering,GOPEN,84.68
 4167,"Yeshwantrao Chavan College of Engineering,Wanadongri, Nagpur (Un-Aided Autonomous)",416719110,Civil Engineering,GSC,81.84
 4167,"Yeshwantrao Chavan College of Engineering,Wanadongri, Nagpur (Un-Aided Autonomous)",416719110,Civil Engineering,GNTB,80.21
@@ -5959,18 +5959,18 @@ Institute Code,College Name,Choice Code,Course,Category,Percentage
 5172,"R. C. Patel Institute of Technology, Shirpur (Un-Aided Autonomous Linguistic Minority - Gujarathi)",517291210,Computer Science and Engineering(Data Science),GOPEN,84.86
 5172,"R. C. Patel Institute of Technology, Shirpur (Un-Aided Autonomous Linguistic Minority - Gujarathi)",517291210,Computer Science and Engineering(Data Science),LOPEN,86
 5172,"R. C. Patel Institute of Technology, Shirpur (Un-Aided Autonomous Linguistic Minority - Gujarathi)",517292110,Artificial Intelligence and Machine Learning,GOPEN,84.86
-5173,"SNJBs Late Sau. Kantabai Bhavarlalji Jain College of Engineering, (Jain Gurukul), Neminagar,Chandwad,(Nashik) (Un-Aided Religious Minority - Jain)",517319110,Civil Engineering,GOPEN,66.63
-5173,"SNJBs Late Sau. Kantabai Bhavarlalji Jain College of Engineering, (Jain Gurukul), Neminagar,Chandwad,(Nashik) (Un-Aided Religious Minority - Jain)",517319110,Civil Engineering,LOPEN,57.19
-5173,"SNJBs Late Sau. Kantabai Bhavarlalji Jain College of Engineering, (Jain Gurukul), Neminagar,Chandwad,(Nashik) (Un-Aided Religious Minority - Jain)",517324510,Computer Engineering,GOPEN,84.91
-5173,"SNJBs Late Sau. Kantabai Bhavarlalji Jain College of Engineering, (Jain Gurukul), Neminagar,Chandwad,(Nashik) (Un-Aided Religious Minority - Jain)",517324510,Computer Engineering,LOPEN,86.06
-5173,"SNJBs Late Sau. Kantabai Bhavarlalji Jain College of Engineering, (Jain Gurukul), Neminagar,Chandwad,(Nashik) (Un-Aided Religious Minority - Jain)",517324510,Computer Engineering,MI,75.6
-5173,"SNJBs Late Sau. Kantabai Bhavarlalji Jain College of Engineering, (Jain Gurukul), Neminagar,Chandwad,(Nashik) (Un-Aided Religious Minority - Jain)",517337210,Electronics and Telecommunication Engg,GOPEN,82.65
-5173,"SNJBs Late Sau. Kantabai Bhavarlalji Jain College of Engineering, (Jain Gurukul), Neminagar,Chandwad,(Nashik) (Un-Aided Religious Minority - Jain)",517337210,Electronics and Telecommunication Engg,LOPEN,88.47
-5173,"SNJBs Late Sau. Kantabai Bhavarlalji Jain College of Engineering, (Jain Gurukul), Neminagar,Chandwad,(Nashik) (Un-Aided Religious Minority - Jain)",517337210,Electronics and Telecommunication Engg,MI,62.91
-5173,"SNJBs Late Sau. Kantabai Bhavarlalji Jain College of Engineering, (Jain Gurukul), Neminagar,Chandwad,(Nashik) (Un-Aided Religious Minority - Jain)",517361210,Mechanical Engineering,GOPEN,78.36
-5173,"SNJBs Late Sau. Kantabai Bhavarlalji Jain College of Engineering, (Jain Gurukul), Neminagar,Chandwad,(Nashik) (Un-Aided Religious Minority - Jain)",517361210,Mechanical Engineering,LOPEN,69.03
-5173,"SNJBs Late Sau. Kantabai Bhavarlalji Jain College of Engineering, (Jain Gurukul), Neminagar,Chandwad,(Nashik) (Un-Aided Religious Minority - Jain)",517399510,Artificial Intelligence and Data Science,GOPEN,84.29
-5173,"SNJBs Late Sau. Kantabai Bhavarlalji Jain College of Engineering, (Jain Gurukul), Neminagar,Chandwad,(Nashik) (Un-Aided Religious Minority - Jain)",517399510,Artificial Intelligence and Data Science,MI,67.54
+5173,"SNJBs Late Sau. Kantabai Bhavarlalji Jain College of Engineering, (Jain Gurukul), Neminagar,Chandwad,(Nashik) (Un-Aided Religious Minority - Jain),Nashik",517319110,Civil Engineering,GOPEN,66.63
+5173,"SNJBs Late Sau. Kantabai Bhavarlalji Jain College of Engineering, (Jain Gurukul), Neminagar,Chandwad,(Nashik) (Un-Aided Religious Minority - Jain),Nashik",517319110,Civil Engineering,LOPEN,57.19
+5173,"SNJBs Late Sau. Kantabai Bhavarlalji Jain College of Engineering, (Jain Gurukul), Neminagar,Chandwad,(Nashik) (Un-Aided Religious Minority - Jain),Nashik",517324510,Computer Engineering,GOPEN,84.91
+5173,"SNJBs Late Sau. Kantabai Bhavarlalji Jain College of Engineering, (Jain Gurukul), Neminagar,Chandwad,(Nashik) (Un-Aided Religious Minority - Jain),Nashik",517324510,Computer Engineering,LOPEN,86.06
+5173,"SNJBs Late Sau. Kantabai Bhavarlalji Jain College of Engineering, (Jain Gurukul), Neminagar,Chandwad,(Nashik) (Un-Aided Religious Minority - Jain),Nashik",517324510,Computer Engineering,MI,75.6
+5173,"SNJBs Late Sau. Kantabai Bhavarlalji Jain College of Engineering, (Jain Gurukul), Neminagar,Chandwad,(Nashik) (Un-Aided Religious Minority - Jain),Nashik",517337210,Electronics and Telecommunication Engg,GOPEN,82.65
+5173,"SNJBs Late Sau. Kantabai Bhavarlalji Jain College of Engineering, (Jain Gurukul), Neminagar,Chandwad,(Nashik) (Un-Aided Religious Minority - Jain),Nashik",517337210,Electronics and Telecommunication Engg,LOPEN,88.47
+5173,"SNJBs Late Sau. Kantabai Bhavarlalji Jain College of Engineering, (Jain Gurukul), Neminagar,Chandwad,(Nashik) (Un-Aided Religious Minority - Jain),Nashik",517337210,Electronics and Telecommunication Engg,MI,62.91
+5173,"SNJBs Late Sau. Kantabai Bhavarlalji Jain College of Engineering, (Jain Gurukul), Neminagar,Chandwad,(Nashik) (Un-Aided Religious Minority - Jain),Nashik",517361210,Mechanical Engineering,GOPEN,78.36
+5173,"SNJBs Late Sau. Kantabai Bhavarlalji Jain College of Engineering, (Jain Gurukul), Neminagar,Chandwad,(Nashik) (Un-Aided Religious Minority - Jain),Nashik",517361210,Mechanical Engineering,LOPEN,69.03
+5173,"SNJBs Late Sau. Kantabai Bhavarlalji Jain College of Engineering, (Jain Gurukul), Neminagar,Chandwad,(Nashik) (Un-Aided Religious Minority - Jain),Nashik",517399510,Artificial Intelligence and Data Science,GOPEN,84.29
+5173,"SNJBs Late Sau. Kantabai Bhavarlalji Jain College of Engineering, (Jain Gurukul), Neminagar,Chandwad,(Nashik) (Un-Aided Religious Minority - Jain),Nashik",517399510,Artificial Intelligence and Data Science,MI,67.54
 5177,"Matoshri College of Engineering and Research Centre, Eklahare, Nashik (Un-Aided)",517719110,Civil Engineering,GOPEN,53.27
 5177,"Matoshri College of Engineering and Research Centre, Eklahare, Nashik (Un-Aided)",517719110,Civil Engineering,LOPEN,60.84
 5177,"Matoshri College of Engineering and Research Centre, Eklahare, Nashik (Un-Aided)",517719110,Civil Engineering,EWS,64.21
@@ -6963,86 +6963,86 @@ Institute Code,College Name,Choice Code,Course,Category,Percentage
 6005,"Government College of Engineering, Karad (Government Autonomous)",600561210,Mechanical Engineering,LOPEN,87.54
 6005,"Government College of Engineering, Karad (Government Autonomous)",600561210,Mechanical Engineering,LSC,79.32
 6005,"Government College of Engineering, Karad (Government Autonomous)",600561210,Mechanical Engineering,EWS,87.54
-6006,COEP Technological University (University Autonomous),600619110,Civil Engineering,GOPEN,95.68
-6006,COEP Technological University (University Autonomous),600619110,Civil Engineering,GSC,92.21
-6006,COEP Technological University (University Autonomous),600619110,Civil Engineering,GST,90.18
-6006,COEP Technological University (University Autonomous),600619110,Civil Engineering,GOBC,95.27
-6006,COEP Technological University (University Autonomous),600619110,Civil Engineering,LOPEN,96
-6006,COEP Technological University (University Autonomous),600619110,Civil Engineering,LNTA,94
-6006,COEP Technological University (University Autonomous),600619110,Civil Engineering,LOBC,94.32
-6006,COEP Technological University (University Autonomous),600619110,Civil Engineering,LSEBC,94.58
-6006,COEP Technological University (University Autonomous),600619110,Civil Engineering,EWS,91.63
-6006,COEP Technological University (University Autonomous),600624510,Computer Engineering,PWDR-OBC,94.35
-6006,COEP Technological University (University Autonomous),600624510,Computer Engineering,GOPEN,97.82
-6006,COEP Technological University (University Autonomous),600624510,Computer Engineering,GSC,95.65
-6006,COEP Technological University (University Autonomous),600624510,Computer Engineering,GST,89.83
-6006,COEP Technological University (University Autonomous),600624510,Computer Engineering,GNTB,95
-6006,COEP Technological University (University Autonomous),600624510,Computer Engineering,GNTD,96.29
-6006,COEP Technological University (University Autonomous),600624510,Computer Engineering,GOBC,96.82
-6006,COEP Technological University (University Autonomous),600624510,Computer Engineering,GSEBC,96.51
-6006,COEP Technological University (University Autonomous),600624510,Computer Engineering,LOPEN,97.59
-6006,COEP Technological University (University Autonomous),600624510,Computer Engineering,LSC,96.06
-6006,COEP Technological University (University Autonomous),600624510,Computer Engineering,LOBC,97.5
-6006,COEP Technological University (University Autonomous),600624510,Computer Engineering,EWS,96.4
-6006,COEP Technological University (University Autonomous),600626610,Robotics and Artificial Intelligence,GOPEN,95.29
-6006,COEP Technological University (University Autonomous),600626610,Robotics and Artificial Intelligence,GOBC,95.11
-6006,COEP Technological University (University Autonomous),600626610,Robotics and Artificial Intelligence,GSEBC,95.03
-6006,COEP Technological University (University Autonomous),600626610,Robotics and Artificial Intelligence,LOPEN,96.22
-6006,COEP Technological University (University Autonomous),600626610,Robotics and Artificial Intelligence,LSC,93.05
-6006,COEP Technological University (University Autonomous),600626610,Robotics and Artificial Intelligence,LST,78.23
-6006,COEP Technological University (University Autonomous),600626610,Robotics and Artificial Intelligence,EWS,95.45
-6006,COEP Technological University (University Autonomous),600629310,Electrical Engineering,GOPEN,95.68
-6006,COEP Technological University (University Autonomous),600629310,Electrical Engineering,GSC,93.17
-6006,COEP Technological University (University Autonomous),600629310,Electrical Engineering,GST,91.72
-6006,COEP Technological University (University Autonomous),600629310,Electrical Engineering,GNTA,93.33
-6006,COEP Technological University (University Autonomous),600629310,Electrical Engineering,GOBC,95.42
-6006,COEP Technological University (University Autonomous),600629310,Electrical Engineering,GSEBC,94.94
-6006,COEP Technological University (University Autonomous),600629310,Electrical Engineering,LOPEN,94.94
-6006,COEP Technological University (University Autonomous),600629310,Electrical Engineering,LOBC,93.56
-6006,COEP Technological University (University Autonomous),600629310,Electrical Engineering,EWS,92.94
-6006,COEP Technological University (University Autonomous),600637210,Electronics and Telecommunication Engg,GOPEN,95.26
-6006,COEP Technological University (University Autonomous),600637210,Electronics and Telecommunication Engg,GSC,93.59
-6006,COEP Technological University (University Autonomous),600637210,Electronics and Telecommunication Engg,GST,87.32
-6006,COEP Technological University (University Autonomous),600637210,Electronics and Telecommunication Engg,GNTA,92.23
-6006,COEP Technological University (University Autonomous),600637210,Electronics and Telecommunication Engg,GOBC,94.89
-6006,COEP Technological University (University Autonomous),600637210,Electronics and Telecommunication Engg,LOPEN,94.71
-6006,COEP Technological University (University Autonomous),600637210,Electronics and Telecommunication Engg,LSEBC,94.71
-6006,COEP Technological University (University Autonomous),600637210,Electronics and Telecommunication Engg,EWS,94.18
-6006,COEP Technological University (University Autonomous),600646410,Instrumentation and Control Engineering,GOPEN,94.24
-6006,COEP Technological University (University Autonomous),600646410,Instrumentation and Control Engineering,GOBC,94.18
-6006,COEP Technological University (University Autonomous),600646410,Instrumentation and Control Engineering,LSC,83
-6006,COEP Technological University (University Autonomous),600646410,Instrumentation and Control Engineering,EWS,86.5
-6006,COEP Technological University (University Autonomous),600661210,Mechanical Engineering,DEFR-SEBC,81.49
-6006,COEP Technological University (University Autonomous),600661210,Mechanical Engineering,GOPEN,94.67
-6006,COEP Technological University (University Autonomous),600661210,Mechanical Engineering,GSC,92.35
-6006,COEP Technological University (University Autonomous),600661210,Mechanical Engineering,GST,88.92
-6006,COEP Technological University (University Autonomous),600661210,Mechanical Engineering,GNTB,93.2
-6006,COEP Technological University (University Autonomous),600661210,Mechanical Engineering,GNTC,94.05
-6006,COEP Technological University (University Autonomous),600661210,Mechanical Engineering,GOBC,94.48
-6006,COEP Technological University (University Autonomous),600661210,Mechanical Engineering,GSEBC,91.74
-6006,COEP Technological University (University Autonomous),600661210,Mechanical Engineering,LOPEN,93.11
-6006,COEP Technological University (University Autonomous),600661210,Mechanical Engineering,LSC,90.18
-6006,COEP Technological University (University Autonomous),600661210,Mechanical Engineering,LST,88.41
-6006,COEP Technological University (University Autonomous),600661210,Mechanical Engineering,LOBC,90.87
-6006,COEP Technological University (University Autonomous),600661210,Mechanical Engineering,PWDR-SC,75.74
-6006,COEP Technological University (University Autonomous),600661210,Mechanical Engineering,EWS,94.41
-6006,COEP Technological University (University Autonomous),600662710,Manufacturing Science and Engineering,GOPEN,92.67
-6006,COEP Technological University (University Autonomous),600662710,Manufacturing Science and Engineering,GOBC,92.21
-6006,COEP Technological University (University Autonomous),600662710,Manufacturing Science and Engineering,GSEBC,91.38
-6006,COEP Technological University (University Autonomous),600662710,Manufacturing Science and Engineering,LOPEN,92.89
-6006,COEP Technological University (University Autonomous),600662710,Manufacturing Science and Engineering,LSC,80.13
-6006,COEP Technological University (University Autonomous),600662710,Manufacturing Science and Engineering,LNTA,73.12
-6006,COEP Technological University (University Autonomous),600662710,Manufacturing Science and Engineering,LOBC,74.41
-6006,COEP Technological University (University Autonomous),600662710,Manufacturing Science and Engineering,EWS,89.08
-6006,COEP Technological University (University Autonomous),600669410,Metallurgy and Material Technology,GOPEN,90.62
-6006,COEP Technological University (University Autonomous),600669410,Metallurgy and Material Technology,GSC,88.15
-6006,COEP Technological University (University Autonomous),600669410,Metallurgy and Material Technology,GNTA,85.05
-6006,COEP Technological University (University Autonomous),600669410,Metallurgy and Material Technology,GNTC,81.23
-6006,COEP Technological University (University Autonomous),600669410,Metallurgy and Material Technology,GOBC,89.29
-6006,COEP Technological University (University Autonomous),600669410,Metallurgy and Material Technology,LOPEN,83.9
-6006,COEP Technological University (University Autonomous),600669410,Metallurgy and Material Technology,LOBC,76
-6006,COEP Technological University (University Autonomous),600669410,Metallurgy and Material Technology,LSEBC,81.22
-6006,COEP Technological University (University Autonomous),600669410,Metallurgy and Material Technology,EWS,87.08
+6006,"COEP Technological University (University Autonomous),Pune",600619110,Civil Engineering,GOPEN,95.68
+6006,"COEP Technological University (University Autonomous),Pune",600619110,Civil Engineering,GSC,92.21
+6006,"COEP Technological University (University Autonomous),Pune",600619110,Civil Engineering,GST,90.18
+6006,"COEP Technological University (University Autonomous),Pune",600619110,Civil Engineering,GOBC,95.27
+6006,"COEP Technological University (University Autonomous),Pune",600619110,Civil Engineering,LOPEN,96
+6006,"COEP Technological University (University Autonomous),Pune",600619110,Civil Engineering,LNTA,94
+6006,"COEP Technological University (University Autonomous),Pune",600619110,Civil Engineering,LOBC,94.32
+6006,"COEP Technological University (University Autonomous),Pune",600619110,Civil Engineering,LSEBC,94.58
+6006,"COEP Technological University (University Autonomous),Pune",600619110,Civil Engineering,EWS,91.63
+6006,"COEP Technological University (University Autonomous),Pune",600624510,Computer Engineering,PWDR-OBC,94.35
+6006,"COEP Technological University (University Autonomous),Pune",600624510,Computer Engineering,GOPEN,97.82
+6006,"COEP Technological University (University Autonomous),Pune",600624510,Computer Engineering,GSC,95.65
+6006,"COEP Technological University (University Autonomous),Pune",600624510,Computer Engineering,GST,89.83
+6006,"COEP Technological University (University Autonomous),Pune",600624510,Computer Engineering,GNTB,95
+6006,"COEP Technological University (University Autonomous),Pune",600624510,Computer Engineering,GNTD,96.29
+6006,"COEP Technological University (University Autonomous),Pune",600624510,Computer Engineering,GOBC,96.82
+6006,"COEP Technological University (University Autonomous),Pune",600624510,Computer Engineering,GSEBC,96.51
+6006,"COEP Technological University (University Autonomous),Pune",600624510,Computer Engineering,LOPEN,97.59
+6006,"COEP Technological University (University Autonomous),Pune",600624510,Computer Engineering,LSC,96.06
+6006,"COEP Technological University (University Autonomous),Pune",600624510,Computer Engineering,LOBC,97.5
+6006,"COEP Technological University (University Autonomous),Pune",600624510,Computer Engineering,EWS,96.4
+6006,"COEP Technological University (University Autonomous),Pune",600626610,Robotics and Artificial Intelligence,GOPEN,95.29
+6006,"COEP Technological University (University Autonomous),Pune",600626610,Robotics and Artificial Intelligence,GOBC,95.11
+6006,"COEP Technological University (University Autonomous),Pune",600626610,Robotics and Artificial Intelligence,GSEBC,95.03
+6006,"COEP Technological University (University Autonomous),Pune",600626610,Robotics and Artificial Intelligence,LOPEN,96.22
+6006,"COEP Technological University (University Autonomous),Pune",600626610,Robotics and Artificial Intelligence,LSC,93.05
+6006,"COEP Technological University (University Autonomous),Pune",600626610,Robotics and Artificial Intelligence,LST,78.23
+6006,"COEP Technological University (University Autonomous),Pune",600626610,Robotics and Artificial Intelligence,EWS,95.45
+6006,"COEP Technological University (University Autonomous),Pune",600629310,Electrical Engineering,GOPEN,95.68
+6006,"COEP Technological University (University Autonomous),Pune",600629310,Electrical Engineering,GSC,93.17
+6006,"COEP Technological University (University Autonomous),Pune",600629310,Electrical Engineering,GST,91.72
+6006,"COEP Technological University (University Autonomous),Pune",600629310,Electrical Engineering,GNTA,93.33
+6006,"COEP Technological University (University Autonomous),Pune",600629310,Electrical Engineering,GOBC,95.42
+6006,"COEP Technological University (University Autonomous),Pune",600629310,Electrical Engineering,GSEBC,94.94
+6006,"COEP Technological University (University Autonomous),Pune",600629310,Electrical Engineering,LOPEN,94.94
+6006,"COEP Technological University (University Autonomous),Pune",600629310,Electrical Engineering,LOBC,93.56
+6006,"COEP Technological University (University Autonomous),Pune",600629310,Electrical Engineering,EWS,92.94
+6006,"COEP Technological University (University Autonomous),Pune",600637210,Electronics and Telecommunication Engg,GOPEN,95.26
+6006,"COEP Technological University (University Autonomous),Pune",600637210,Electronics and Telecommunication Engg,GSC,93.59
+6006,"COEP Technological University (University Autonomous),Pune",600637210,Electronics and Telecommunication Engg,GST,87.32
+6006,"COEP Technological University (University Autonomous),Pune",600637210,Electronics and Telecommunication Engg,GNTA,92.23
+6006,"COEP Technological University (University Autonomous),Pune",600637210,Electronics and Telecommunication Engg,GOBC,94.89
+6006,"COEP Technological University (University Autonomous),Pune",600637210,Electronics and Telecommunication Engg,LOPEN,94.71
+6006,"COEP Technological University (University Autonomous),Pune",600637210,Electronics and Telecommunication Engg,LSEBC,94.71
+6006,"COEP Technological University (University Autonomous),Pune",600637210,Electronics and Telecommunication Engg,EWS,94.18
+6006,"COEP Technological University (University Autonomous),Pune",600646410,Instrumentation and Control Engineering,GOPEN,94.24
+6006,"COEP Technological University (University Autonomous),Pune",600646410,Instrumentation and Control Engineering,GOBC,94.18
+6006,"COEP Technological University (University Autonomous),Pune",600646410,Instrumentation and Control Engineering,LSC,83
+6006,"COEP Technological University (University Autonomous),Pune",600646410,Instrumentation and Control Engineering,EWS,86.5
+6006,"COEP Technological University (University Autonomous),Pune",600661210,Mechanical Engineering,DEFR-SEBC,81.49
+6006,"COEP Technological University (University Autonomous),Pune",600661210,Mechanical Engineering,GOPEN,94.67
+6006,"COEP Technological University (University Autonomous),Pune",600661210,Mechanical Engineering,GSC,92.35
+6006,"COEP Technological University (University Autonomous),Pune",600661210,Mechanical Engineering,GST,88.92
+6006,"COEP Technological University (University Autonomous),Pune",600661210,Mechanical Engineering,GNTB,93.2
+6006,"COEP Technological University (University Autonomous),Pune",600661210,Mechanical Engineering,GNTC,94.05
+6006,"COEP Technological University (University Autonomous),Pune",600661210,Mechanical Engineering,GOBC,94.48
+6006,"COEP Technological University (University Autonomous),Pune",600661210,Mechanical Engineering,GSEBC,91.74
+6006,"COEP Technological University (University Autonomous),Pune",600661210,Mechanical Engineering,LOPEN,93.11
+6006,"COEP Technological University (University Autonomous),Pune",600661210,Mechanical Engineering,LSC,90.18
+6006,"COEP Technological University (University Autonomous),Pune",600661210,Mechanical Engineering,LST,88.41
+6006,"COEP Technological University (University Autonomous),Pune",600661210,Mechanical Engineering,LOBC,90.87
+6006,"COEP Technological University (University Autonomous),Pune",600661210,Mechanical Engineering,PWDR-SC,75.74
+6006,"COEP Technological University (University Autonomous),Pune",600661210,Mechanical Engineering,EWS,94.41
+6006,"COEP Technological University (University Autonomous),Pune",600662710,Manufacturing Science and Engineering,GOPEN,92.67
+6006,"COEP Technological University (University Autonomous),Pune",600662710,Manufacturing Science and Engineering,GOBC,92.21
+6006,"COEP Technological University (University Autonomous),Pune",600662710,Manufacturing Science and Engineering,GSEBC,91.38
+6006,"COEP Technological University (University Autonomous),Pune",600662710,Manufacturing Science and Engineering,LOPEN,92.89
+6006,"COEP Technological University (University Autonomous),Pune",600662710,Manufacturing Science and Engineering,LSC,80.13
+6006,"COEP Technological University (University Autonomous),Pune",600662710,Manufacturing Science and Engineering,LNTA,73.12
+6006,"COEP Technological University (University Autonomous),Pune",600662710,Manufacturing Science and Engineering,LOBC,74.41
+6006,"COEP Technological University (University Autonomous),Pune",600662710,Manufacturing Science and Engineering,EWS,89.08
+6006,"COEP Technological University (University Autonomous),Pune",600669410,Metallurgy and Material Technology,GOPEN,90.62
+6006,"COEP Technological University (University Autonomous),Pune",600669410,Metallurgy and Material Technology,GSC,88.15
+6006,"COEP Technological University (University Autonomous),Pune",600669410,Metallurgy and Material Technology,GNTA,85.05
+6006,"COEP Technological University (University Autonomous),Pune",600669410,Metallurgy and Material Technology,GNTC,81.23
+6006,"COEP Technological University (University Autonomous),Pune",600669410,Metallurgy and Material Technology,GOBC,89.29
+6006,"COEP Technological University (University Autonomous),Pune",600669410,Metallurgy and Material Technology,LOPEN,83.9
+6006,"COEP Technological University (University Autonomous),Pune",600669410,Metallurgy and Material Technology,LOBC,76
+6006,"COEP Technological University (University Autonomous),Pune",600669410,Metallurgy and Material Technology,LSEBC,81.22
+6006,"COEP Technological University (University Autonomous),Pune",600669410,Metallurgy and Material Technology,EWS,87.08
 6007,"Walchand College of Engineering, Sangli (Government-Aided Autonomous)",600719110,Civil Engineering,GOPEN,95
 6007,"Walchand College of Engineering, Sangli (Government-Aided Autonomous)",600719110,Civil Engineering,GSC,91.37
 6007,"Walchand College of Engineering, Sangli (Government-Aided Autonomous)",600719110,Civil Engineering,GST,82.95
@@ -10884,30 +10884,30 @@ Institute Code,College Name,Choice Code,Course,Category,Percentage
 6419,"Nutan College of Engineering and Research, Talegaon Dabhade Tal. Maval, Pune (Un-Aided)",641991310,Computer Science and Engineering (Artificial Intelligence),LSC,74.97
 6419,"Nutan College of Engineering and Research, Talegaon Dabhade Tal. Maval, Pune (Un-Aided)",641991310,Computer Science and Engineering (Artificial Intelligence),LNTC,72.74
 6419,"Nutan College of Engineering and Research, Talegaon Dabhade Tal. Maval, Pune (Un-Aided)",641991310,Computer Science and Engineering (Artificial Intelligence),LOBC,79.66
-6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided)",644419110,Civil Engineering,GOPEN,72.37
-6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided)",644419110,Civil Engineering,GSC,61.45
-6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided)",644419110,Civil Engineering,GNTC,63.21
-6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided)",644419110,Civil Engineering,LOPEN,73.95
-6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided)",644419110,Civil Engineering,EWS,82.32
-6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided)",644424510,Computer Engineering,GOPEN,66
-6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided)",644424510,Computer Engineering,GSC,60.51
-6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided)",644424510,Computer Engineering,GNTB,58.97
-6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided)",644424510,Computer Engineering,GNTC,62.59
-6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided)",644424510,Computer Engineering,GOBC,60.06
-6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided)",644424510,Computer Engineering,GSEBC,62.94
-6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided)",644424510,Computer Engineering,LOPEN,71.14
-6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided)",644424510,Computer Engineering,LSC,64.91
-6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided)",644424510,Computer Engineering,LNTB,67.54
-6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided)",644424510,Computer Engineering,LNTC,67.41
-6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided)",644424510,Computer Engineering,LNTD,65.59
-6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided)",644424510,Computer Engineering,LOBC,65.6
-6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided)",644424510,Computer Engineering,LSEBC,64.4
-6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided)",644424510,Computer Engineering,EWS,65.14
-6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided)",644461210,Mechanical Engineering,GOPEN,72.56
-6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided)",644461210,Mechanical Engineering,GSC,48.67
-6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided)",644461210,Mechanical Engineering,GNTC,57.25
-6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided)",644461210,Mechanical Engineering,GOBC,62.59
-6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided)",644461210,Mechanical Engineering,LOPEN,70.94
+6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided),Solapur",644419110,Civil Engineering,GOPEN,72.37
+6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided),Solapur",644419110,Civil Engineering,GSC,61.45
+6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided),Solapur",644419110,Civil Engineering,GNTC,63.21
+6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided),Solapur",644419110,Civil Engineering,LOPEN,73.95
+6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided),Solapur",644419110,Civil Engineering,EWS,82.32
+6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided),Solapur",644424510,Computer Engineering,GOPEN,66
+6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided),Solapur",644424510,Computer Engineering,GSC,60.51
+6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided),Solapur",644424510,Computer Engineering,GNTB,58.97
+6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided),Solapur",644424510,Computer Engineering,GNTC,62.59
+6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided),Solapur",644424510,Computer Engineering,GOBC,60.06
+6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided),Solapur",644424510,Computer Engineering,GSEBC,62.94
+6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided),Solapur",644424510,Computer Engineering,LOPEN,71.14
+6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided),Solapur",644424510,Computer Engineering,LSC,64.91
+6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided),Solapur",644424510,Computer Engineering,LNTB,67.54
+6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided),Solapur",644424510,Computer Engineering,LNTC,67.41
+6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided),Solapur",644424510,Computer Engineering,LNTD,65.59
+6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided),Solapur",644424510,Computer Engineering,LOBC,65.6
+6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided),Solapur",644424510,Computer Engineering,LSEBC,64.4
+6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided),Solapur",644424510,Computer Engineering,EWS,65.14
+6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided),Solapur",644461210,Mechanical Engineering,GOPEN,72.56
+6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided),Solapur",644461210,Mechanical Engineering,GSC,48.67
+6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided),Solapur",644461210,Mechanical Engineering,GNTC,57.25
+6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided),Solapur",644461210,Mechanical Engineering,GOBC,62.59
+6444,"Shriram Institute Of Engineering & Technology, (Poly), Paniv (Un-Aided),Solapur",644461210,Mechanical Engineering,LOPEN,70.94
 6466,"Shree Santkrupa Shikshan Sanstha, Shree Santkrupa Institute Of Engineering & Technology, Karad (Un-Aided)",646619110,Civil Engineering,GOPEN,57.58
 6466,"Shree Santkrupa Shikshan Sanstha, Shree Santkrupa Institute Of Engineering & Technology, Karad (Un-Aided)",646619110,Civil Engineering,LOPEN,65.68
 6466,"Shree Santkrupa Shikshan Sanstha, Shree Santkrupa Institute Of Engineering & Technology, Karad (Un-Aided)",646624210,Computer Science and Engineering,GOPEN,75
@@ -11009,20 +11009,20 @@ Institute Code,College Name,Choice Code,Course,Category,Percentage
 6609,"Jaihind College Of Engineering,Kuran (Un-Aided)",660961210,Mechanical Engineering,GSEBC,69.62
 6609,"Jaihind College Of Engineering,Kuran (Un-Aided)",660961210,Mechanical Engineering,LOPEN,64.54
 6609,"Jaihind College Of Engineering,Kuran (Un-Aided)",660961210,Mechanical Engineering,LNTA,72.87
-6622,ISBM College Of Engineering Pune (Un-Aided Linguistic Minority - Hindi),662224510,Computer Engineering,GOPEN,84.17
-6622,ISBM College Of Engineering Pune (Un-Aided Linguistic Minority - Hindi),662224510,Computer Engineering,LOPEN,85.37
-6622,ISBM College Of Engineering Pune (Un-Aided Linguistic Minority - Hindi),662224510,Computer Engineering,MI,62.46
-6622,ISBM College Of Engineering Pune (Un-Aided Linguistic Minority - Hindi),662237210,Electronics and Telecommunication Engg,GOPEN,78.12
-6622,ISBM College Of Engineering Pune (Un-Aided Linguistic Minority - Hindi),662237210,Electronics and Telecommunication Engg,LOPEN,80.65
-6622,ISBM College Of Engineering Pune (Un-Aided Linguistic Minority - Hindi),662261210,Mechanical Engineering,GOPEN,70.36
-6622,ISBM College Of Engineering Pune (Un-Aided Linguistic Minority - Hindi),662261210,Mechanical Engineering,LOPEN,62.31
-6622,ISBM College Of Engineering Pune (Un-Aided Linguistic Minority - Hindi),662261210,Mechanical Engineering,MI,48.61
-6622,ISBM College Of Engineering Pune (Un-Aided Linguistic Minority - Hindi),662292110,Artificial Intelligence and Machine Learning,GOPEN,82.4
-6622,ISBM College Of Engineering Pune (Un-Aided Linguistic Minority - Hindi),662292110,Artificial Intelligence and Machine Learning,LOPEN,83.03
-6622,ISBM College Of Engineering Pune (Un-Aided Linguistic Minority - Hindi),662292110,Artificial Intelligence and Machine Learning,MI,67.31
-6622,ISBM College Of Engineering Pune (Un-Aided Linguistic Minority - Hindi),662299510,Artificial Intelligence and Data Science,GOPEN,81.94
-6622,ISBM College Of Engineering Pune (Un-Aided Linguistic Minority - Hindi),662299510,Artificial Intelligence and Data Science,LOPEN,82.4
-6622,ISBM College Of Engineering Pune (Un-Aided Linguistic Minority - Hindi),662299510,Artificial Intelligence and Data Science,MI,64.75
+6622,"ISBM College Of Engineering Pune (Un-Aided Linguistic Minority - Hindi),Pune",662224510,Computer Engineering,GOPEN,84.17
+6622,"ISBM College Of Engineering Pune (Un-Aided Linguistic Minority - Hindi),Pune",662224510,Computer Engineering,LOPEN,85.37
+6622,"ISBM College Of Engineering Pune (Un-Aided Linguistic Minority - Hindi),Pune",662224510,Computer Engineering,MI,62.46
+6622,"ISBM College Of Engineering Pune (Un-Aided Linguistic Minority - Hindi),Pune",662237210,Electronics and Telecommunication Engg,GOPEN,78.12
+6622,"ISBM College Of Engineering Pune (Un-Aided Linguistic Minority - Hindi),Pune",662237210,Electronics and Telecommunication Engg,LOPEN,80.65
+6622,"ISBM College Of Engineering Pune (Un-Aided Linguistic Minority - Hindi),Pune",662261210,Mechanical Engineering,GOPEN,70.36
+6622,"ISBM College Of Engineering Pune (Un-Aided Linguistic Minority - Hindi),Pune",662261210,Mechanical Engineering,LOPEN,62.31
+6622,"ISBM College Of Engineering Pune (Un-Aided Linguistic Minority - Hindi),Pune",662261210,Mechanical Engineering,MI,48.61
+6622,"ISBM College Of Engineering Pune (Un-Aided Linguistic Minority - Hindi),Pune",662292110,Artificial Intelligence and Machine Learning,GOPEN,82.4
+6622,"ISBM College Of Engineering Pune (Un-Aided Linguistic Minority - Hindi),Pune",662292110,Artificial Intelligence and Machine Learning,LOPEN,83.03
+6622,"ISBM College Of Engineering Pune (Un-Aided Linguistic Minority - Hindi),Pune",662292110,Artificial Intelligence and Machine Learning,MI,67.31
+6622,"ISBM College Of Engineering Pune (Un-Aided Linguistic Minority - Hindi),Pune",662299510,Artificial Intelligence and Data Science,GOPEN,81.94
+6622,"ISBM College Of Engineering Pune (Un-Aided Linguistic Minority - Hindi),Pune",662299510,Artificial Intelligence and Data Science,LOPEN,82.4
+6622,"ISBM College Of Engineering Pune (Un-Aided Linguistic Minority - Hindi),Pune",662299510,Artificial Intelligence and Data Science,MI,64.75
 6625,"Universal College of Engineering & Research, Sasewadi (Un-Aided)",662519110,Civil Engineering,GOPEN,66.16
 6625,"Universal College of Engineering & Research, Sasewadi (Un-Aided)",662519110,Civil Engineering,GSEBC,64.74
 6625,"Universal College of Engineering & Research, Sasewadi (Un-Aided)",662519110,Civil Engineering,LOPEN,63.04
@@ -11102,46 +11102,46 @@ Institute Code,College Name,Choice Code,Course,Category,Percentage
 6628,"Dattakala Group Of Institutions, Swami - Chincholi Tal. Daund Dist. Pune (Un-Aided)",662884410,Electronics and Computer Engineering,GNTC,65.14
 6628,"Dattakala Group Of Institutions, Swami - Chincholi Tal. Daund Dist. Pune (Un-Aided)",662884410,Electronics and Computer Engineering,GOBC,64.63
 6628,"Dattakala Group Of Institutions, Swami - Chincholi Tal. Daund Dist. Pune (Un-Aided)",662884410,Electronics and Computer Engineering,LOPEN,67.44
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663219110,Civil Engineering,GOPEN,70
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663219110,Civil Engineering,LOPEN,75.89
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663224510,Computer Engineering,GOPEN,82.38
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663224510,Computer Engineering,GSC,77.43
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663224510,Computer Engineering,GNTA,65.37
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663224510,Computer Engineering,GNTC,80.57
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663224510,Computer Engineering,GOBC,80.88
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663224510,Computer Engineering,GSEBC,81.71
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663224510,Computer Engineering,LOPEN,83.26
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663224510,Computer Engineering,LSC,78.06
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663224510,Computer Engineering,LOBC,80.86
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663224510,Computer Engineering,LSEBC,80.06
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663224510,Computer Engineering,EWS,74.97
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663229310,Electrical Engineering,GOPEN,75.11
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663229310,Electrical Engineering,GSC,67.33
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663229310,Electrical Engineering,GNTA,65.25
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663229310,Electrical Engineering,GNTB,72.11
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663229310,Electrical Engineering,GNTD,67.83
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663229310,Electrical Engineering,GOBC,66.97
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663229310,Electrical Engineering,GSEBC,69.56
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663229310,Electrical Engineering,LOPEN,76.28
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663229310,Electrical Engineering,LSC,66.28
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663229310,Electrical Engineering,LNTC,74.97
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663229310,Electrical Engineering,LOBC,69.82
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663229310,Electrical Engineering,LSEBC,67.83
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663237210,Electronics and Telecommunication Engg,GOPEN,75.94
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663237210,Electronics and Telecommunication Engg,GSC,67.13
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663237210,Electronics and Telecommunication Engg,GNTC,75.24
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663237210,Electronics and Telecommunication Engg,GOBC,71.94
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663237210,Electronics and Telecommunication Engg,GSEBC,71.94
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663237210,Electronics and Telecommunication Engg,LOPEN,76.63
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663237210,Electronics and Telecommunication Engg,LOBC,72.23
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663237210,Electronics and Telecommunication Engg,EWS,75.07
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663261210,Mechanical Engineering,GOPEN,68.06
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663261210,Mechanical Engineering,LOPEN,68.51
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663292110,Artificial Intelligence and Machine Learning,GOPEN,81.37
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663292110,Artificial Intelligence and Machine Learning,GSC,76.06
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663292110,Artificial Intelligence and Machine Learning,LOPEN,80.23
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663292110,Artificial Intelligence and Machine Learning,LOBC,78.74
-6632,Navsahyadri Education Societys Group of Institutions (Un-Aided),663292110,Artificial Intelligence and Machine Learning,LSEBC,80.17
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663219110,Civil Engineering,GOPEN,70
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663219110,Civil Engineering,LOPEN,75.89
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663224510,Computer Engineering,GOPEN,82.38
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663224510,Computer Engineering,GSC,77.43
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663224510,Computer Engineering,GNTA,65.37
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663224510,Computer Engineering,GNTC,80.57
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663224510,Computer Engineering,GOBC,80.88
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663224510,Computer Engineering,GSEBC,81.71
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663224510,Computer Engineering,LOPEN,83.26
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663224510,Computer Engineering,LSC,78.06
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663224510,Computer Engineering,LOBC,80.86
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663224510,Computer Engineering,LSEBC,80.06
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663224510,Computer Engineering,EWS,74.97
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663229310,Electrical Engineering,GOPEN,75.11
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663229310,Electrical Engineering,GSC,67.33
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663229310,Electrical Engineering,GNTA,65.25
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663229310,Electrical Engineering,GNTB,72.11
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663229310,Electrical Engineering,GNTD,67.83
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663229310,Electrical Engineering,GOBC,66.97
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663229310,Electrical Engineering,GSEBC,69.56
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663229310,Electrical Engineering,LOPEN,76.28
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663229310,Electrical Engineering,LSC,66.28
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663229310,Electrical Engineering,LNTC,74.97
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663229310,Electrical Engineering,LOBC,69.82
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663229310,Electrical Engineering,LSEBC,67.83
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663237210,Electronics and Telecommunication Engg,GOPEN,75.94
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663237210,Electronics and Telecommunication Engg,GSC,67.13
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663237210,Electronics and Telecommunication Engg,GNTC,75.24
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663237210,Electronics and Telecommunication Engg,GOBC,71.94
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663237210,Electronics and Telecommunication Engg,GSEBC,71.94
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663237210,Electronics and Telecommunication Engg,LOPEN,76.63
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663237210,Electronics and Telecommunication Engg,LOBC,72.23
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663237210,Electronics and Telecommunication Engg,EWS,75.07
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663261210,Mechanical Engineering,GOPEN,68.06
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663261210,Mechanical Engineering,LOPEN,68.51
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663292110,Artificial Intelligence and Machine Learning,GOPEN,81.37
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663292110,Artificial Intelligence and Machine Learning,GSC,76.06
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663292110,Artificial Intelligence and Machine Learning,LOPEN,80.23
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663292110,Artificial Intelligence and Machine Learning,LOBC,78.74
+6632,"Navsahyadri Education Societys Group of Institutions (Un-Aided),Pune",663292110,Artificial Intelligence and Machine Learning,LSEBC,80.17
 6634,"KJEIs Trinity Academy of Engineering, Yewalewadi, Pune (Un-Aided)",663419110,Civil Engineering,GOPEN,60.42
 6634,"KJEIs Trinity Academy of Engineering, Yewalewadi, Pune (Un-Aided)",663419110,Civil Engineering,LOPEN,83.79
 6634,"KJEIs Trinity Academy of Engineering, Yewalewadi, Pune (Un-Aided)",663424510,Computer Engineering,GOPEN,88.17
@@ -11710,48 +11710,48 @@ Institute Code,College Name,Choice Code,Course,Category,Percentage
 6762,"Nanasaheb Mahadik College of Engineering,Walwa, Sangli. (Un-Aided)",676261210,Mechanical Engineering,GSC,52.53
 6762,"Nanasaheb Mahadik College of Engineering,Walwa, Sangli. (Un-Aided)",676261210,Mechanical Engineering,GNTA,65.85
 6762,"Nanasaheb Mahadik College of Engineering,Walwa, Sangli. (Un-Aided)",676261210,Mechanical Engineering,LOPEN,66.51
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676619110,Civil Engineering,GOPEN,64.26
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676619110,Civil Engineering,LOPEN,74.05
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676624510,Computer Engineering,GOPEN,73.14
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676624510,Computer Engineering,GNTA,67.83
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676624510,Computer Engineering,GNTB,70.72
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676624510,Computer Engineering,GNTC,69.77
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676624510,Computer Engineering,GOBC,61.47
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676624510,Computer Engineering,GSEBC,67.31
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676624510,Computer Engineering,LOPEN,76.51
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676624510,Computer Engineering,LSC,71.75
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676624510,Computer Engineering,LOBC,66.8
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676624510,Computer Engineering,LSEBC,74.34
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676624510,Computer Engineering,EWS,61.59
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676637210,Electronics and Telecommunication Engg,GOPEN,70.71
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676637210,Electronics and Telecommunication Engg,GSC,56.47
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676637210,Electronics and Telecommunication Engg,GNTB,68.94
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676637210,Electronics and Telecommunication Engg,GNTC,66.06
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676637210,Electronics and Telecommunication Engg,GSEBC,64.41
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676637210,Electronics and Telecommunication Engg,LOPEN,75
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676637210,Electronics and Telecommunication Engg,LSC,74
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676637210,Electronics and Telecommunication Engg,LNTC,67
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676637210,Electronics and Telecommunication Engg,LOBC,69.88
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676637210,Electronics and Telecommunication Engg,LSEBC,61.71
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676637210,Electronics and Telecommunication Engg,EWS,67.64
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676661210,Mechanical Engineering,GOPEN,71.69
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676661210,Mechanical Engineering,GSC,61.82
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676661210,Mechanical Engineering,GNTA,63.33
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676661210,Mechanical Engineering,GNTC,70.71
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676661210,Mechanical Engineering,GOBC,70.51
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676661210,Mechanical Engineering,GSEBC,60.51
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676661210,Mechanical Engineering,LOPEN,77.13
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676661210,Mechanical Engineering,LSC,68
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676661210,Mechanical Engineering,LNTC,73.33
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676661210,Mechanical Engineering,LOBC,69.69
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676661210,Mechanical Engineering,LSEBC,75.18
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676661210,Mechanical Engineering,EWS,58.24
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676699510,Artificial Intelligence and Data Science,GOPEN,71.71
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676699510,Artificial Intelligence and Data Science,GSC,69.65
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676699510,Artificial Intelligence and Data Science,GNTB,58.48
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676699510,Artificial Intelligence and Data Science,GOBC,71.63
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676699510,Artificial Intelligence and Data Science,LOPEN,72.56
-6766,Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),676699510,Artificial Intelligence and Data Science,LNTC,59.37
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676619110,Civil Engineering,GOPEN,64.26
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676619110,Civil Engineering,LOPEN,74.05
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676624510,Computer Engineering,GOPEN,73.14
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676624510,Computer Engineering,GNTA,67.83
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676624510,Computer Engineering,GNTB,70.72
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676624510,Computer Engineering,GNTC,69.77
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676624510,Computer Engineering,GOBC,61.47
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676624510,Computer Engineering,GSEBC,67.31
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676624510,Computer Engineering,LOPEN,76.51
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676624510,Computer Engineering,LSC,71.75
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676624510,Computer Engineering,LOBC,66.8
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676624510,Computer Engineering,LSEBC,74.34
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676624510,Computer Engineering,EWS,61.59
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676637210,Electronics and Telecommunication Engg,GOPEN,70.71
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676637210,Electronics and Telecommunication Engg,GSC,56.47
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676637210,Electronics and Telecommunication Engg,GNTB,68.94
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676637210,Electronics and Telecommunication Engg,GNTC,66.06
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676637210,Electronics and Telecommunication Engg,GSEBC,64.41
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676637210,Electronics and Telecommunication Engg,LOPEN,75
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676637210,Electronics and Telecommunication Engg,LSC,74
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676637210,Electronics and Telecommunication Engg,LNTC,67
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676637210,Electronics and Telecommunication Engg,LOBC,69.88
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676637210,Electronics and Telecommunication Engg,LSEBC,61.71
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676637210,Electronics and Telecommunication Engg,EWS,67.64
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676661210,Mechanical Engineering,GOPEN,71.69
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676661210,Mechanical Engineering,GSC,61.82
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676661210,Mechanical Engineering,GNTA,63.33
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676661210,Mechanical Engineering,GNTC,70.71
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676661210,Mechanical Engineering,GOBC,70.51
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676661210,Mechanical Engineering,GSEBC,60.51
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676661210,Mechanical Engineering,LOPEN,77.13
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676661210,Mechanical Engineering,LSC,68
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676661210,Mechanical Engineering,LNTC,73.33
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676661210,Mechanical Engineering,LOBC,69.69
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676661210,Mechanical Engineering,LSEBC,75.18
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676661210,Mechanical Engineering,EWS,58.24
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676699510,Artificial Intelligence and Data Science,GOPEN,71.71
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676699510,Artificial Intelligence and Data Science,GSC,69.65
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676699510,Artificial Intelligence and Data Science,GNTB,58.48
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676699510,Artificial Intelligence and Data Science,GOBC,71.63
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676699510,Artificial Intelligence and Data Science,LOPEN,72.56
+6766,"Phaltan Education Societys College of Engineering Thakurki Tal- Phaltan Dist-Satara (Un-Aided),Satara",676699510,Artificial Intelligence and Data Science,LNTC,59.37
 6767,"Suman Ramesh Tulsiani Technical Campus: Faculty of Engineering, Kamshet,Pune. (Un-Aided)",676724510,Computer Engineering,GOPEN,78.06
 6767,"Suman Ramesh Tulsiani Technical Campus: Faculty of Engineering, Kamshet,Pune. (Un-Aided)",676724510,Computer Engineering,GSC,68.51
 6767,"Suman Ramesh Tulsiani Technical Campus: Faculty of Engineering, Kamshet,Pune. (Un-Aided)",676724510,Computer Engineering,GNTA,68.69
@@ -12299,41 +12299,41 @@ Institute Code,College Name,Choice Code,Course,Category,Percentage
 6808,"Keystone School of Engineering, Pune (Un-Aided)",680861210,Mechanical Engineering,GOBC,55.54
 6808,"Keystone School of Engineering, Pune (Un-Aided)",680861210,Mechanical Engineering,LOPEN,60.9
 6808,"Keystone School of Engineering, Pune (Un-Aided)",680861210,Mechanical Engineering,EWS,77.95
-6811,Sanjay Ghodawat Institute (Un-Aided),681119110,Civil Engineering,GOPEN,59.32
-6811,Sanjay Ghodawat Institute (Un-Aided),681119110,Civil Engineering,GOBC,59.11
-6811,Sanjay Ghodawat Institute (Un-Aided),681119110,Civil Engineering,LOPEN,70.89
-6811,Sanjay Ghodawat Institute (Un-Aided),681124210,Computer Science and Engineering,GOPEN,87.6
-6811,Sanjay Ghodawat Institute (Un-Aided),681124210,Computer Science and Engineering,GSC,82.34
-6811,Sanjay Ghodawat Institute (Un-Aided),681124210,Computer Science and Engineering,GNTB,75.09
-6811,Sanjay Ghodawat Institute (Un-Aided),681124210,Computer Science and Engineering,GOBC,83.56
-6811,Sanjay Ghodawat Institute (Un-Aided),681124210,Computer Science and Engineering,LOPEN,88.91
-6811,Sanjay Ghodawat Institute (Un-Aided),681124210,Computer Science and Engineering,LNTC,80.06
-6811,Sanjay Ghodawat Institute (Un-Aided),681124210,Computer Science and Engineering,LSEBC,86.06
-6811,Sanjay Ghodawat Institute (Un-Aided),681124210,Computer Science and Engineering,EWS,83.49
-6811,Sanjay Ghodawat Institute (Un-Aided),681129310,Electrical Engineering,GOPEN,78.39
-6811,Sanjay Ghodawat Institute (Un-Aided),681129310,Electrical Engineering,GSC,67.89
-6811,Sanjay Ghodawat Institute (Un-Aided),681129310,Electrical Engineering,GNTA,67.28
-6811,Sanjay Ghodawat Institute (Un-Aided),681129310,Electrical Engineering,GNTB,72.5
-6811,Sanjay Ghodawat Institute (Un-Aided),681129310,Electrical Engineering,GOBC,62.83
-6811,Sanjay Ghodawat Institute (Un-Aided),681129310,Electrical Engineering,GSEBC,65.47
-6811,Sanjay Ghodawat Institute (Un-Aided),681129310,Electrical Engineering,LOPEN,80.5
-6811,Sanjay Ghodawat Institute (Un-Aided),681129310,Electrical Engineering,LSC,72.78
-6811,Sanjay Ghodawat Institute (Un-Aided),681129310,Electrical Engineering,LOBC,67
-6811,Sanjay Ghodawat Institute (Un-Aided),681129310,Electrical Engineering,LSEBC,77.06
-6811,Sanjay Ghodawat Institute (Un-Aided),681129310,Electrical Engineering,PWD-O,70.71
-6811,Sanjay Ghodawat Institute (Un-Aided),681129310,Electrical Engineering,EWS,68.89
-6811,Sanjay Ghodawat Institute (Un-Aided),681137210,Electronics and Telecommunication Engg,GOPEN,79.35
-6811,Sanjay Ghodawat Institute (Un-Aided),681137210,Electronics and Telecommunication Engg,GSC,70.53
-6811,Sanjay Ghodawat Institute (Un-Aided),681137210,Electronics and Telecommunication Engg,GOBC,73.41
-6811,Sanjay Ghodawat Institute (Un-Aided),681137210,Electronics and Telecommunication Engg,GSEBC,75.88
-6811,Sanjay Ghodawat Institute (Un-Aided),681137210,Electronics and Telecommunication Engg,LOPEN,81.18
-6811,Sanjay Ghodawat Institute (Un-Aided),681137210,Electronics and Telecommunication Engg,LNTB,70
-6811,Sanjay Ghodawat Institute (Un-Aided),681137210,Electronics and Telecommunication Engg,LOBC,77.47
-6811,Sanjay Ghodawat Institute (Un-Aided),681137210,Electronics and Telecommunication Engg,EWS,65
-6811,Sanjay Ghodawat Institute (Un-Aided),681161210,Mechanical Engineering,GOPEN,71.54
-6811,Sanjay Ghodawat Institute (Un-Aided),681161210,Mechanical Engineering,GSC,63.33
-6811,Sanjay Ghodawat Institute (Un-Aided),681161210,Mechanical Engineering,GOBC,66.15
-6811,Sanjay Ghodawat Institute (Un-Aided),681161210,Mechanical Engineering,LOPEN,64.18
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681119110,Civil Engineering,GOPEN,59.32
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681119110,Civil Engineering,GOBC,59.11
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681119110,Civil Engineering,LOPEN,70.89
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681124210,Computer Science and Engineering,GOPEN,87.6
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681124210,Computer Science and Engineering,GSC,82.34
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681124210,Computer Science and Engineering,GNTB,75.09
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681124210,Computer Science and Engineering,GOBC,83.56
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681124210,Computer Science and Engineering,LOPEN,88.91
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681124210,Computer Science and Engineering,LNTC,80.06
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681124210,Computer Science and Engineering,LSEBC,86.06
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681124210,Computer Science and Engineering,EWS,83.49
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681129310,Electrical Engineering,GOPEN,78.39
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681129310,Electrical Engineering,GSC,67.89
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681129310,Electrical Engineering,GNTA,67.28
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681129310,Electrical Engineering,GNTB,72.5
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681129310,Electrical Engineering,GOBC,62.83
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681129310,Electrical Engineering,GSEBC,65.47
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681129310,Electrical Engineering,LOPEN,80.5
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681129310,Electrical Engineering,LSC,72.78
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681129310,Electrical Engineering,LOBC,67
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681129310,Electrical Engineering,LSEBC,77.06
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681129310,Electrical Engineering,PWD-O,70.71
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681129310,Electrical Engineering,EWS,68.89
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681137210,Electronics and Telecommunication Engg,GOPEN,79.35
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681137210,Electronics and Telecommunication Engg,GSC,70.53
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681137210,Electronics and Telecommunication Engg,GOBC,73.41
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681137210,Electronics and Telecommunication Engg,GSEBC,75.88
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681137210,Electronics and Telecommunication Engg,LOPEN,81.18
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681137210,Electronics and Telecommunication Engg,LNTB,70
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681137210,Electronics and Telecommunication Engg,LOBC,77.47
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681137210,Electronics and Telecommunication Engg,EWS,65
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681161210,Mechanical Engineering,GOPEN,71.54
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681161210,Mechanical Engineering,GSC,63.33
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681161210,Mechanical Engineering,GOBC,66.15
+6811,"Sanjay Ghodawat Institute (Un-Aided),Kolhapur",681161210,Mechanical Engineering,LOPEN,64.18
 6815,"Vidya Prasarini Sabhas College of Engineering & Technology, Lonavala (Un-Aided)",681519110,Civil Engineering,GOPEN,79.13
 6815,"Vidya Prasarini Sabhas College of Engineering & Technology, Lonavala (Un-Aided)",681519110,Civil Engineering,GSC,70.37
 6815,"Vidya Prasarini Sabhas College of Engineering & Technology, Lonavala (Un-Aided)",681519110,Civil Engineering,GST,72.63
@@ -12543,34 +12543,34 @@ Institute Code,College Name,Choice Code,Course,Category,Percentage
 6901,"MAEERs MIT College of Railway Engineering and Research, Jamgaon, Barshi (Un-Aided)",690137210,Electronics and Telecommunication Engg,EWS,82.82
 6901,"MAEERs MIT College of Railway Engineering and Research, Jamgaon, Barshi (Un-Aided)",690161210,Mechanical Engineering,GOPEN,62.53
 6901,"MAEERs MIT College of Railway Engineering and Research, Jamgaon, Barshi (Un-Aided)",690161210,Mechanical Engineering,PWD-O,84.56
-6938,Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),690161210,Computer Science and Engineering,LOPEN,83.38
-6938,Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),690161210,Computer Science and Engineering,LSC,72.4
-6938,Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),690161210,Computer Science and Engineering,LNTA,82.38
-6938,Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),690161210,Computer Science and Engineering,LNTB,77.63
-6938,Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),690161210,Computer Science and Engineering,LNTC,76.86
-6938,Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),690161210,Computer Science and Engineering,LOBC,81.31
-6938,Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),690161210,Computer Science and Engineering,LSEBC,77.6
-6938,Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),690161210,Computer Science and Engineering,PWD-O,76.06
-6938,Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),690161210,Computer Science and Engineering,EWS,86
-6938,Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),690161210,Electrical Engineering,LOPEN,72.11
-6938,Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),690161210,Electrical Engineering,LSC,69.56
-6938,Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),690161210,Electrical Engineering,LNTA,71.17
-6938,Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),690161210,Electrical Engineering,LOBC,67.39
-6938,Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),690161210,Electrical Engineering,EWS,79.44
-6938,Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),690161210,Electronics and Telecommunication Engg,LOPEN,77.47
-6938,Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),690161210,Electronics and Telecommunication Engg,LSC,69.54
-6938,Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),690161210,Electronics and Telecommunication Engg,LNTA,67.59
-6938,Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),690161210,Electronics and Telecommunication Engg,LOBC,73.29
-6938,Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),690161210,Electronics and Telecommunication Engg,LSEBC,72.82
-6938,Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),690161210,Electronics and Telecommunication Engg,EWS,76.35
-6938,Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),690161210,Computer Science and Engineering (Artificial Intelligence and Data Science),LOPEN,78.86
-6938,Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),690161210,Computer Science and Engineering (Artificial Intelligence and Data Science),LSC,65.2
-6938,Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),690161210,Computer Science and Engineering (Artificial Intelligence and Data Science),LNTA,61.71
-6938,Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),690161210,Computer Science and Engineering (Artificial Intelligence and Data Science),LNTB,71.25
-6938,Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),690161210,Computer Science and Engineering (Artificial Intelligence and Data Science),LNTC,73.03
-6938,Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),690161210,Computer Science and Engineering (Artificial Intelligence and Data Science),LOBC,77.25
-6938,Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),690161210,Computer Science and Engineering (Artificial Intelligence and Data Science),LSEBC,72.06
-6938,Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),690161210,Computer Science and Engineering (Artificial Intelligence and Data Science),EWS,82.86
+6938,"Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),Solapur",690161210,Computer Science and Engineering,LOPEN,83.38
+6938,"Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),Solapur",690161210,Computer Science and Engineering,LSC,72.4
+6938,"Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),Solapur",690161210,Computer Science and Engineering,LNTA,82.38
+6938,"Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),Solapur",690161210,Computer Science and Engineering,LNTB,77.63
+6938,"Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),Solapur",690161210,Computer Science and Engineering,LNTC,76.86
+6938,"Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),Solapur",690161210,Computer Science and Engineering,LOBC,81.31
+6938,"Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),Solapur",690161210,Computer Science and Engineering,LSEBC,77.6
+6938,"Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),Solapur",690161210,Computer Science and Engineering,PWD-O,76.06
+6938,"Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),Solapur",690161210,Computer Science and Engineering,EWS,86
+6938,"Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),Solapur",690161210,Electrical Engineering,LOPEN,72.11
+6938,"Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),Solapur",690161210,Electrical Engineering,LSC,69.56
+6938,"Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),Solapur",690161210,Electrical Engineering,LNTA,71.17
+6938,"Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),Solapur",690161210,Electrical Engineering,LOBC,67.39
+6938,"Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),Solapur",690161210,Electrical Engineering,EWS,79.44
+6938,"Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),Solapur",690161210,Electronics and Telecommunication Engg,LOPEN,77.47
+6938,"Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),Solapur",690161210,Electronics and Telecommunication Engg,LSC,69.54
+6938,"Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),Solapur",690161210,Electronics and Telecommunication Engg,LNTA,67.59
+6938,"Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),Solapur",690161210,Electronics and Telecommunication Engg,LOBC,73.29
+6938,"Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),Solapur",690161210,Electronics and Telecommunication Engg,LSEBC,72.82
+6938,"Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),Solapur",690161210,Electronics and Telecommunication Engg,EWS,76.35
+6938,"Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),Solapur",690161210,Computer Science and Engineering (Artificial Intelligence and Data Science),LOPEN,78.86
+6938,"Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),Solapur",690161210,Computer Science and Engineering (Artificial Intelligence and Data Science),LSC,65.2
+6938,"Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),Solapur",690161210,Computer Science and Engineering (Artificial Intelligence and Data Science),LNTA,61.71
+6938,"Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),Solapur",690161210,Computer Science and Engineering (Artificial Intelligence and Data Science),LNTB,71.25
+6938,"Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),Solapur",690161210,Computer Science and Engineering (Artificial Intelligence and Data Science),LNTC,73.03
+6938,"Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),Solapur",690161210,Computer Science and Engineering (Artificial Intelligence and Data Science),LOBC,77.25
+6938,"Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),Solapur",690161210,Computer Science and Engineering (Artificial Intelligence and Data Science),LSEBC,72.06
+6938,"Shree Siddheshwar Womens College Of Engineering Solapur. (Un-Aided),Solapur",690161210,Computer Science and Engineering (Artificial Intelligence and Data Science),EWS,82.86
 6991,"Dr. D.Y. Patil Technical Campus, Varale, Talegaon, Pune (Un-Aided)",699124510,Computer Engineering,ORP,75.19
 6991,"Dr. D.Y. Patil Technical Campus, Varale, Talegaon, Pune (Un-Aided)",699124510,Computer Engineering,GOPEN,83.71
 6991,"Dr. D.Y. Patil Technical Campus, Varale, Talegaon, Pune (Un-Aided)",699124510,Computer Engineering,GSC,76.69
