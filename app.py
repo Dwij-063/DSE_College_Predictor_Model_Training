@@ -6,6 +6,12 @@ import pickle
 app = Flask(__name__)
 CORS(app)
 
+@app.route("/", methods=["GET"])
+def home():
+    return jsonify({
+        "status": "ML Service Running"
+    })
+
 @app.route("/predict", methods=["POST"])
 def predict():
     try:
